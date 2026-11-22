@@ -1,597 +1,1412 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Morphora Spaces — Office Design &amp; Build in 60 Days</title>
-  <meta name="description" content="At Morphora Spaces, we don’t just design interiors we challenge conventions. Office design and build, from concept to handover, in 60 days." />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morphora Spaces - Office Design &amp; Build in 60 Days</title>
+    <meta
+      name="description"
+      content="At Morphora Spaces, we don’t just design interiors we challenge conventions. Office design and build, from concept to handover, in 60 days."
+    />
 
-  <link rel="icon" href="favicon.ico" sizes="32x32" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
-  <!-- Font: Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet" />
+    <!-- Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/sections.css" />
-  <script>document.documentElement.classList.add('js');</script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="page">
-    <!-- ============ NAVBAR ============ -->
-    <header class="navbar" id="top">
-      <nav class="nav-links" aria-label="Primary">
-        <a href="https://morphoraspaces.com/about/">About</a>
-        <a href="#top" class="active">Design &amp; Build</a>
-        <a href="https://morphoraspaces.com/real-estate/">Real Estate Advisory</a>
-        <a href="https://morphoraspaces.com/pmc/">PMC</a>
-      </nav>
+    <div class="page">
+      <!-- ============ NAVBAR ============ -->
+      <header class="navbar" id="top">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="https://morphoraspaces.com/about/">About</a>
+          <a href="#top" class="active">Design &amp; Build</a>
+          <a href="https://morphoraspaces.com/real-estate/"
+            >Real Estate Advisory</a
+          >
+          <a href="https://morphoraspaces.com/pmc/">PMC</a>
+        </nav>
 
-      <a href="#top" class="logo" aria-label="Morphora Spaces home"><img src="assets/logo-black.png" alt="" width="36" height="40" /><span>Morphora Spaces</span></a>
+        <a href="#top" class="logo" aria-label="Morphora Spaces home"
+          ><img
+            src="assets/logo-black.png"
+            alt=""
+            width="36"
+            height="40"
+          /><span>Morphora Spaces</span></a
+        >
 
-      <div class="nav-right">
-        <nav class="nav-links nav-links--right" aria-label="Secondary">
+        <div class="nav-right">
+          <nav class="nav-links nav-links--right" aria-label="Secondary">
+            <a href="https://morphoraspaces.com/portfolio/">Portfolio</a>
+            <a href="https://morphoraspaces.com/resources/">Resources</a>
+            <a href="https://morphoraspaces.com/contact/">Contact Us</a>
+          </nav>
+          <a href="tel:+917719155155" class="btn btn-light nav-call">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"
+              />
+            </svg>
+            +91 77191 55155
+          </a>
+          <button
+            class="menu-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu" hidden>
+          <a href="https://morphoraspaces.com/about/">About</a>
+          <a href="#top">Design &amp; Build</a>
+          <a href="https://morphoraspaces.com/real-estate/"
+            >Real Estate Advisory</a
+          >
+          <a href="https://morphoraspaces.com/pmc/">PMC</a>
           <a href="https://morphoraspaces.com/portfolio/">Portfolio</a>
           <a href="https://morphoraspaces.com/resources/">Resources</a>
           <a href="https://morphoraspaces.com/contact/">Contact Us</a>
-        </nav>
-        <a href="tel:+917719155155" class="btn btn-light nav-call">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-          +91 77191 55155
-        </a>
-        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
-          <span></span><span></span>
-        </button>
-      </div>
+          <a href="tel:+917719155155" class="btn btn-dark">+91 77191 55155</a>
+        </div>
+      </header>
 
-      <div class="mobile-menu" id="mobile-menu" hidden>
-        <a href="https://morphoraspaces.com/about/">About</a>
-        <a href="#top">Design &amp; Build</a>
-        <a href="https://morphoraspaces.com/real-estate/">Real Estate Advisory</a>
-        <a href="https://morphoraspaces.com/pmc/">PMC</a>
-        <a href="https://morphoraspaces.com/portfolio/">Portfolio</a>
-        <a href="https://morphoraspaces.com/resources/">Resources</a>
-        <a href="https://morphoraspaces.com/contact/">Contact Us</a>
-        <a href="tel:+917719155155" class="btn btn-dark">+91 77191 55155</a>
-      </div>
-    </header>
+      <main id="main">
+        <!-- ============ HERO ============ -->
+        <section class="hero">
+          <div class="hero-sketch" aria-hidden="true"></div>
 
-    <main id="main">
-      <!-- ============ HERO ============ -->
-      <section class="hero">
-        <div class="hero-sketch" aria-hidden="true"></div>
-
-        <div class="hero-content">
-          <h1 class="hero-title">
-            <span class="reveal">Design Office Spaces That</span>
-            <span class="reveal">Inspire Your Team</span>
-          </h1>
-          <p class="hero-text reveal">
-            At Morphora Spaces, we don’t just design interiors we challenge conventions. By blending creativity with strategy, we deliver transformative spaces that go far beyond aesthetics. Every project is a bold solution tailored to our clients’ evolving needs, redefining how people work, live, and connect.
-          </p>
-          <div class="btn-row reveal">
-            <a href="#enquire" class="btn btn-dark" data-enquire>Enquire Now</a>
-            <a href="#portfolio" class="btn btn-outline">View Work</a>
+          <div class="hero-content">
+            <h1 class="hero-title">
+              <span class="reveal">Design Office Spaces That</span>
+              <span class="reveal">Inspire Your Team</span>
+            </h1>
+            <p class="hero-text reveal">
+              At Morphora Spaces, we don’t just design interiors we challenge
+              conventions. By blending creativity with strategy, we deliver
+              transformative spaces that go far beyond aesthetics. Every project
+              is a bold solution tailored to our clients’ evolving needs,
+              redefining how people work, live, and connect.
+            </p>
+            <div class="btn-row reveal">
+              <a href="#enquire" class="btn btn-dark" data-enquire
+                >Enquire Now</a
+              >
+              <a href="#portfolio" class="btn btn-outline">View Work</a>
+            </div>
           </div>
-        </div>
 
-        <div class="hero-gallery" aria-label="Featured office interiors">
-          <figure class="card" style="--i:-2"><img src="assets/hero-1.jpg" alt="Office corridor with timber slat wall and yellow ceiling feature" /></figure>
-          <figure class="card" style="--i:-1"><img src="assets/hero-2.jpg" alt="Breakout lounge with sofa, round table and planted shelving" /></figure>
-          <figure class="card" style="--i:0"><img src="assets/hero-3.jpg" alt="Reception with timber wall, amphitheatre seating and ring lights" /></figure>
-          <figure class="card" style="--i:1"><img src="assets/hero-4.jpg" alt="Meeting space with geometric feature wall and screen" /></figure>
-          <figure class="card" style="--i:2"><img src="assets/hero-5.jpg" alt="Glass-walled cabins along a green walkway" /></figure>
-        </div>
-      </section>
-
-      <!-- ============ ABOUT ============ -->
-      <section class="section about" id="about">
-        <img class="about-img about-img--1 parallax" data-speed="0.06" src="assets/about-1.jpg" alt="Bright office cafeteria with tall windows" />
-        <img class="about-img about-img--2 parallax" data-speed="-0.05" src="assets/about-2.jpg" alt="Long open-plan workstations with hanging plants" />
-        <img class="about-img about-img--3 parallax" data-speed="0.05" src="assets/about-3.jpg" alt="Colourful collaboration area with pendant lights" />
-        <img class="about-img about-img--4 parallax" data-speed="-0.05" src="assets/about-4.jpg" alt="Open office with glass partitions and blue carpet" />
-
-        <div class="about-content">
-          <p class="eyebrow fade-up">About Us</p>
-          <h2 class="section-title fade-up">
-            <span>Office Design &amp; Build</span>
-            <span>All Within 60 Days!</span>
-          </h2>
-          <p class="section-text fade-up">
-            Experience an accelerated office transformation with our comprehensive design and build services, from initial concept and meticulous planning to seamless execution and impeccable finish, all within 60 Days!
-          </p>
-          <p class="section-text section-text--sm fade-up">
-            We reimagine interiors as intelligent ecosystems that adapt, inspire, and elevate. Our spaces go beyond beauty to deliver bold, forward-thinking solutions that shape the future of how we work and live.
-          </p>
-          <div class="btn-row btn-row--center fade-up">
-            <a href="#enquire" class="btn btn-dark" data-enquire>Consult Now</a>
-            <a href="https://morphoraspaces.com/about/" class="link-arrow">Know More
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-            </a>
+          <div class="hero-gallery" aria-label="Featured office interiors">
+            <figure class="card" style="--i: -2">
+              <img
+                src="assets/hero-1.jpg"
+                alt="Office corridor with timber slat wall and yellow ceiling feature"
+              />
+            </figure>
+            <figure class="card" style="--i: -1">
+              <img
+                src="assets/hero-2.jpg"
+                alt="Breakout lounge with sofa, round table and planted shelving"
+              />
+            </figure>
+            <figure class="card" style="--i: 0">
+              <img
+                src="assets/hero-3.jpg"
+                alt="Reception with timber wall, amphitheatre seating and ring lights"
+              />
+            </figure>
+            <figure class="card" style="--i: 1">
+              <img
+                src="assets/hero-4.jpg"
+                alt="Meeting space with geometric feature wall and screen"
+              />
+            </figure>
+            <figure class="card" style="--i: 2">
+              <img
+                src="assets/hero-5.jpg"
+                alt="Glass-walled cabins along a green walkway"
+              />
+            </figure>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- ============ ADVANTAGES ============ -->
-      <section class="section services" id="advantages">
-        <div class="container">
-          <div class="section-head section-head--center">
-            <p class="eyebrow fade-up">What you gain with us?</p>
+        <!-- ============ ABOUT ============ -->
+        <section class="section about" id="about">
+          <img
+            class="about-img about-img--1 parallax"
+            data-speed="0.06"
+            src="assets/about-1.jpg"
+            alt="Bright office cafeteria with tall windows"
+          />
+          <img
+            class="about-img about-img--2 parallax"
+            data-speed="-0.05"
+            src="assets/about-2.jpg"
+            alt="Long open-plan workstations with hanging plants"
+          />
+          <img
+            class="about-img about-img--3 parallax"
+            data-speed="0.05"
+            src="assets/about-3.jpg"
+            alt="Colourful collaboration area with pendant lights"
+          />
+          <img
+            class="about-img about-img--4 parallax"
+            data-speed="-0.05"
+            src="assets/about-4.jpg"
+            alt="Open office with glass partitions and blue carpet"
+          />
+
+          <div class="about-content">
+            <p class="eyebrow fade-up">About Us</p>
             <h2 class="section-title fade-up">
-              <span>The Advantages of</span>
-              <span>Working With Us</span>
+              <span>Office Design &amp; Build</span>
+              <span>All Within 60 Days!</span>
             </h2>
+            <p class="section-text fade-up">
+              Experience an accelerated office transformation with our
+              comprehensive design and build services, from initial concept and
+              meticulous planning to seamless execution and impeccable finish,
+              all within 60 Days!
+            </p>
+            <p class="section-text section-text--sm fade-up">
+              We reimagine interiors as intelligent ecosystems that adapt,
+              inspire, and elevate. Our spaces go beyond beauty to deliver bold,
+              forward-thinking solutions that shape the future of how we work
+              and live.
+            </p>
+            <div class="btn-row btn-row--center fade-up">
+              <a href="#enquire" class="btn btn-dark" data-enquire
+                >Consult Now</a
+              >
+              <a href="https://morphoraspaces.com/about/" class="link-arrow"
+                >Know More
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h15M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
           </div>
+        </section>
 
-          <div class="services-grid services-grid--5">
-            <article class="service-card fade-up">
-              <div class="adv-badge"><svg class="service-icon adv-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h8"/><path d="M12 16h6"/><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M8 11h7"/></svg></div>
-              <h3>Streamlined Execution &amp; Transparency</h3>
-              <p>From concept to completion, our process ensures clarity and collaboration. Track project progress in real-time through intuitive digital dashboards.</p>
-            </article>
-            <article class="service-card fade-up">
-              <div class="adv-badge"><svg class="service-icon adv-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 7 8.7 2.7a2.41 2.41 0 0 0-3.4 0L2.7 5.3a2.41 2.41 0 0 0 0 3.4L7 13"/><path d="m8 6 2-2"/><path d="m18 16 2-2"/><path d="m17 11 4.3 4.3c.94.94.94 2.46 0 3.4l-2.6 2.6c-.94.94-2.46.94-3.4 0L11 17"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg></div>
-              <h3>Design-Led Functionality</h3>
-              <p>We craft office spaces that blend aesthetic elegance with optimal utility, tailored to support workflow, productivity, and brand culture.</p>
-            </article>
-            <article class="service-card fade-up">
-              <div class="adv-badge"><svg class="service-icon adv-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="7"/><circle cx="15" cy="15" r="7"/></svg></div>
-              <h3>Multidisciplinary Expertise</h3>
-              <p>Our cross-functional team brings architecture, interior design, and workspace strategy together. Adapting seamlessly to your industry and needs.</p>
-            </article>
-            <article class="service-card fade-up">
-              <div class="adv-badge"><svg class="service-icon adv-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2l8 5H4z"/></svg></div>
-              <h3>Cultural &amp; Contextual Relevance</h3>
-              <p>We thoughtfully incorporate local materials, regional sensibilities, and cultural motifs to create offices that resonate deeply with your audience.</p>
-            </article>
-            <article class="service-card fade-up">
-              <div class="adv-badge"><svg class="service-icon adv-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></div>
-              <h3>Comprehensive Handover Support</h3>
-              <p>Post-completion, we provide SOPs, maintenance kits, and space optimization guides to ensure your team settles in efficiently and confidently.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ PORTFOLIO ============ -->
-      <section class="section projects" id="portfolio">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow fade-up">Portfolio</p>
+        <!-- ============ ADVANTAGES ============ -->
+        <section class="section services" id="advantages">
+          <div class="container">
+            <div class="section-head section-head--center">
+              <p class="eyebrow fade-up">What you gain with us?</p>
               <h2 class="section-title fade-up">
-                <span>Previous Work</span>
-                <span>and Experiences</span>
+                <span>The Advantages of</span>
+                <span>Working With Us</span>
               </h2>
             </div>
-            <div class="slider-nav fade-up">
-              <button class="arrow-btn" data-dir="-1" aria-label="Previous projects">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>
-              </button>
-              <button class="arrow-btn arrow-btn--dark" data-dir="1" aria-label="Next projects">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </button>
+
+            <div class="services-grid services-grid--5">
+              <article class="service-card fade-up">
+                <div class="adv-badge">
+                  <svg
+                    class="service-icon adv-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M10 6h8" />
+                    <path d="M12 16h6" />
+                    <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+                    <path d="M8 11h7" />
+                  </svg>
+                </div>
+                <h3>Streamlined Execution &amp; Transparency</h3>
+                <p>
+                  From concept to completion, our process ensures clarity and
+                  collaboration. Track project progress in real-time through
+                  intuitive digital dashboards.
+                </p>
+              </article>
+              <article class="service-card fade-up">
+                <div class="adv-badge">
+                  <svg
+                    class="service-icon adv-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M13 7 8.7 2.7a2.41 2.41 0 0 0-3.4 0L2.7 5.3a2.41 2.41 0 0 0 0 3.4L7 13"
+                    />
+                    <path d="m8 6 2-2" />
+                    <path d="m18 16 2-2" />
+                    <path
+                      d="m17 11 4.3 4.3c.94.94.94 2.46 0 3.4l-2.6 2.6c-.94.94-2.46.94-3.4 0L11 17"
+                    />
+                    <path
+                      d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
+                    />
+                    <path d="m15 5 4 4" />
+                  </svg>
+                </div>
+                <h3>Design-Led Functionality</h3>
+                <p>
+                  We craft office spaces that blend aesthetic elegance with
+                  optimal utility, tailored to support workflow, productivity,
+                  and brand culture.
+                </p>
+              </article>
+              <article class="service-card fade-up">
+                <div class="adv-badge">
+                  <svg
+                    class="service-icon adv-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <circle cx="9" cy="9" r="7" />
+                    <circle cx="15" cy="15" r="7" />
+                  </svg>
+                </div>
+                <h3>Multidisciplinary Expertise</h3>
+                <p>
+                  Our cross-functional team brings architecture, interior
+                  design, and workspace strategy together. Adapting seamlessly
+                  to your industry and needs.
+                </p>
+              </article>
+              <article class="service-card fade-up">
+                <div class="adv-badge">
+                  <svg
+                    class="service-icon adv-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 22h18" />
+                    <path d="M6 18v-7" />
+                    <path d="M10 18v-7" />
+                    <path d="M14 18v-7" />
+                    <path d="M18 18v-7" />
+                    <path d="M12 2l8 5H4z" />
+                  </svg>
+                </div>
+                <h3>Cultural &amp; Contextual Relevance</h3>
+                <p>
+                  We thoughtfully incorporate local materials, regional
+                  sensibilities, and cultural motifs to create offices that
+                  resonate deeply with your audience.
+                </p>
+              </article>
+              <article class="service-card fade-up">
+                <div class="adv-badge">
+                  <svg
+                    class="service-icon adv-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+                    <path
+                      d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"
+                    />
+                    <path d="m21 3 1 11h-2" />
+                    <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+                    <path d="M3 4h8" />
+                  </svg>
+                </div>
+                <h3>Comprehensive Handover Support</h3>
+                <p>
+                  Post-completion, we provide SOPs, maintenance kits, and space
+                  optimization guides to ensure your team settles in efficiently
+                  and confidently.
+                </p>
+              </article>
             </div>
           </div>
-        </div>
+        </section>
 
-        <div class="projects-track" tabindex="0" aria-label="Portfolio projects">
-          <article class="project project--lg">
-            <a class="project-img" href="https://morphoraspaces.com/portfolio/ishan-tech-ahmedabad/"><img src="assets/project-ishan.jpg" alt="Ishan Tech reception with blue front desk" loading="lazy" /></a>
-            <div class="project-meta"><h3>Ishan Tech, Ahmedabad</h3><span class="area">5000 Sq. Ft</span></div>
-            <p class="project-partner">Managed and Executed with Phi Designs</p>
-          </article>
-          <article class="project">
-            <a class="project-img" href="https://morphoraspaces.com/portfolio/lafarge-holcim/"><img src="assets/project-lafarge.jpg" alt="Lafarge Holcim reception with stone desk" loading="lazy" /></a>
-            <div class="project-meta"><h3>Lafarge Holcim, Mumbai</h3><span class="area">18,000 Sq. Ft</span></div>
-            <p class="project-partner">Managed and Executed with TOA</p>
-          </article>
-          <article class="project project--low">
-            <a class="project-img" href="https://morphoraspaces.com/portfolio/i-i-fidelis-thane/"><img src="assets/project-fidelis.jpg" alt="I &amp; I Fidelis managing director cabin" loading="lazy" /></a>
-            <div class="project-meta"><h3>I &amp; I Fidelis, Thane</h3><span class="area">2000 Sq. Ft</span></div>
-            <p class="project-partner">Managed and Executed with ANS Designs</p>
-          </article>
-          <article class="project">
-            <a class="project-img" href="https://morphoraspaces.com/portfolio/gro-value-mumbai/"><img src="assets/project-grovalue.jpg" alt="Gro Value open-plan workstations" loading="lazy" /></a>
-            <div class="project-meta"><h3>Gro Value, Mumbai</h3><span class="area">2500 Sq.ft</span></div>
-            <p class="project-partner">Managed and Executed by Morphora Spaces</p>
-          </article>
-          <article class="project project--lg">
-            <a class="project-img" href="https://morphoraspaces.com/portfolio/festival-mumbai/"><img src="assets/project-festival.jpg" alt="Festival office reception with terrazzo floor" loading="lazy" /></a>
-            <div class="project-meta"><h3>Festival, Mumbai</h3><span class="area">3000 Sq.ft</span></div>
-            <p class="project-partner">Managed and Executed with ANS Designs</p>
-          </article>
-          <article class="project">
-            <a class="project-img" href="https://morphoraspaces.com/portfolio/codal-ahmedabad/"><img src="assets/project-codal.jpg" alt="Codal lounge area with blue brand wall" loading="lazy" /></a>
-            <div class="project-meta"><h3>Codal, Ahmedabad</h3><span class="area">12000 Sq. Ft</span></div>
-            <p class="project-partner">Managed and Executed with Phi Designs</p>
-          </article>
-        </div>
-
-        <div class="container">
-          <div class="btn-row projects-cta fade-up">
-            <a href="#enquire" class="btn btn-dark" data-enquire>Consult Now</a>
-            <a href="https://morphoraspaces.com/portfolio/" class="link-arrow">View All Work
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ PROCESS ============ -->
-      <section class="section process" id="process">
-        <div class="container">
-          <div class="section-head section-head--center">
-            <p class="eyebrow fade-up">Our Process</p>
-            <h2 class="section-title fade-up">
-              <span>How We Turn Your Ideas</span>
-              <span>into Impactful Designs!</span>
-            </h2>
-            <a href="#enquire" class="btn btn-dark fade-up process-cta" data-enquire>Talk to an expert</a>
+        <!-- ============ PORTFOLIO ============ -->
+        <section class="section projects" id="portfolio">
+          <div class="container">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow fade-up">Portfolio</p>
+                <h2 class="section-title fade-up">
+                  <span>Previous Work</span>
+                  <span>and Experiences</span>
+                </h2>
+              </div>
+              <div class="slider-nav fade-up">
+                <button
+                  class="arrow-btn"
+                  data-dir="-1"
+                  aria-label="Previous projects"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 12H5M11 6l-6 6 6 6" />
+                  </svg>
+                </button>
+                <button
+                  class="arrow-btn arrow-btn--dark"
+                  data-dir="1"
+                  aria-label="Next projects"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
           </div>
 
-          <div class="process-grid process-grid--4">
-            <article class="step fade-up">
-              <p class="step-num" aria-hidden="true">01</p>
-              <h3>Site Visit &amp; Requirement Gathering</h3>
-              <p>Our team visits your location to understand your needs, vision, and preferences firsthand.</p>
+          <div
+            class="projects-track"
+            tabindex="0"
+            aria-label="Portfolio projects"
+          >
+            <article class="project project--lg">
+              <a
+                class="project-img"
+                href="https://morphoraspaces.com/portfolio/ishan-tech-ahmedabad/"
+                ><img
+                  src="assets/project-ishan.jpg"
+                  alt="Ishan Tech reception with blue front desk"
+                  loading="lazy"
+              /></a>
+              <div class="project-meta">
+                <h3>Ishan Tech, Ahmedabad</h3>
+                <span class="area">5000 Sq. Ft</span>
+              </div>
+              <p class="project-partner">
+                Managed and Executed with Phi Designs
+              </p>
             </article>
-            <article class="step fade-up">
-              <p class="step-num" aria-hidden="true">02</p>
-              <h3>Design &amp; Planning</h3>
-              <p>Share your ideas with us or leave it to our creative team to propose personalized, impactful solutions.</p>
+            <article class="project">
+              <a
+                class="project-img"
+                href="https://morphoraspaces.com/portfolio/lafarge-holcim/"
+                ><img
+                  src="assets/project-lafarge.jpg"
+                  alt="Lafarge Holcim reception with stone desk"
+                  loading="lazy"
+              /></a>
+              <div class="project-meta">
+                <h3>Lafarge Holcim, Mumbai</h3>
+                <span class="area">18,000 Sq. Ft</span>
+              </div>
+              <p class="project-partner">Managed and Executed with TOA</p>
             </article>
-            <article class="step fade-up">
-              <p class="step-num" aria-hidden="true">03</p>
-              <h3>Budget-Friendly Quotation</h3>
-              <p>We provide a detailed quote tailored to your requirements, always keeping your budget in mind.</p>
+            <article class="project project--low">
+              <a
+                class="project-img"
+                href="https://morphoraspaces.com/portfolio/i-i-fidelis-thane/"
+                ><img
+                  src="assets/project-fidelis.jpg"
+                  alt="I &amp; I Fidelis managing director cabin"
+                  loading="lazy"
+              /></a>
+              <div class="project-meta">
+                <h3>I &amp; I Fidelis, Thane</h3>
+                <span class="area">2000 Sq. Ft</span>
+              </div>
+              <p class="project-partner">
+                Managed and Executed with ANS Designs
+              </p>
             </article>
-            <article class="step fade-up">
-              <p class="step-num" aria-hidden="true">04</p>
-              <h3>Execution &amp; Handover</h3>
-              <p>We bring the design to life with precision and quality, ensuring a smooth handover you’ll be proud of.</p>
+            <article class="project">
+              <a
+                class="project-img"
+                href="https://morphoraspaces.com/portfolio/gro-value-mumbai/"
+                ><img
+                  src="assets/project-grovalue.jpg"
+                  alt="Gro Value open-plan workstations"
+                  loading="lazy"
+              /></a>
+              <div class="project-meta">
+                <h3>Gro Value, Mumbai</h3>
+                <span class="area">2500 Sq.ft</span>
+              </div>
+              <p class="project-partner">
+                Managed and Executed by Morphora Spaces
+              </p>
+            </article>
+            <article class="project project--lg">
+              <a
+                class="project-img"
+                href="https://morphoraspaces.com/portfolio/festival-mumbai/"
+                ><img
+                  src="assets/project-festival.jpg"
+                  alt="Festival office reception with terrazzo floor"
+                  loading="lazy"
+              /></a>
+              <div class="project-meta">
+                <h3>Festival, Mumbai</h3>
+                <span class="area">3000 Sq.ft</span>
+              </div>
+              <p class="project-partner">
+                Managed and Executed with ANS Designs
+              </p>
+            </article>
+            <article class="project">
+              <a
+                class="project-img"
+                href="https://morphoraspaces.com/portfolio/codal-ahmedabad/"
+                ><img
+                  src="assets/project-codal.jpg"
+                  alt="Codal lounge area with blue brand wall"
+                  loading="lazy"
+              /></a>
+              <div class="project-meta">
+                <h3>Codal, Ahmedabad</h3>
+                <span class="area">12000 Sq. Ft</span>
+              </div>
+              <p class="project-partner">
+                Managed and Executed with Phi Designs
+              </p>
             </article>
           </div>
-        </div>
-      </section>
 
-      <!-- ============ TESTIMONIALS + STATS ============ -->
-      <section class="section testimonials" id="testimonials">
-        <div class="container">
-          <div class="section-head section-head--center">
-            <p class="eyebrow fade-up">Testimonials</p>
-            <h2 class="section-title fade-up">
-              <span>Voices of Trust</span>
-            </h2>
-            <p class="section-text fade-up">Still wondering if we’re the real deal? Let our clients talk for us. Check out what our clients have to say about their experiences with Morphora Spaces.</p>
+          <div class="container">
+            <div class="btn-row projects-cta fade-up">
+              <a href="#enquire" class="btn btn-dark" data-enquire
+                >Consult Now</a
+              >
+              <a href="https://morphoraspaces.com/portfolio/" class="link-arrow"
+                >View All Work
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h15M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
           </div>
+        </section>
 
-          <div class="testi-grid">
-            <div class="testi-feature fade-up">
-              <img src="assets/about-2.jpg" alt="Open-plan office designed by Morphora Spaces" loading="lazy" />
-              <figure class="quote-card quote-card--overlay testi-rotator" aria-roledescription="carousel" aria-label="Client testimonials">
-                <div class="testi-slides" aria-live="polite">
-                  <div class="testi-slide is-active">
-                    <blockquote>Morphora delivered our new office in exactly 60 days, without a single surprise on budget. The team now loves coming to work.</blockquote>
-                    <figcaption>
-                      <span class="avatar avatar--initials" aria-hidden="true">RM</span>
-                      <span><strong>Rohan Mehta</strong><small>COO, FinEdge Solutions</small></span>
-                      <svg class="quote-mark" viewBox="0 0 40 28" aria-hidden="true"><path d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"/></svg>
-                    </figcaption>
+        <!-- ============ PROCESS ============ -->
+        <section class="section process" id="process">
+          <div class="container">
+            <div class="section-head section-head--center">
+              <p class="eyebrow fade-up">Our Process</p>
+              <h2 class="section-title fade-up">
+                <span>How We Turn Your Ideas</span>
+                <span>into Impactful Designs!</span>
+              </h2>
+              <a
+                href="#enquire"
+                class="btn btn-dark fade-up process-cta"
+                data-enquire
+                >Talk to an expert</a
+              >
+            </div>
+
+            <div class="process-grid process-grid--4">
+              <article class="step fade-up">
+                <p class="step-num" aria-hidden="true">01</p>
+                <h3>Site Visit &amp; Requirement Gathering</h3>
+                <p>
+                  Our team visits your location to understand your needs,
+                  vision, and preferences firsthand.
+                </p>
+              </article>
+              <article class="step fade-up">
+                <p class="step-num" aria-hidden="true">02</p>
+                <h3>Design &amp; Planning</h3>
+                <p>
+                  Share your ideas with us or leave it to our creative team to
+                  propose personalized, impactful solutions.
+                </p>
+              </article>
+              <article class="step fade-up">
+                <p class="step-num" aria-hidden="true">03</p>
+                <h3>Budget-Friendly Quotation</h3>
+                <p>
+                  We provide a detailed quote tailored to your requirements,
+                  always keeping your budget in mind.
+                </p>
+              </article>
+              <article class="step fade-up">
+                <p class="step-num" aria-hidden="true">04</p>
+                <h3>Execution &amp; Handover</h3>
+                <p>
+                  We bring the design to life with precision and quality,
+                  ensuring a smooth handover you’ll be proud of.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ TESTIMONIALS + STATS ============ -->
+        <section class="section testimonials" id="testimonials">
+          <div class="container">
+            <div class="section-head section-head--center">
+              <p class="eyebrow fade-up">Testimonials</p>
+              <h2 class="section-title fade-up">
+                <span>Voices of Trust</span>
+              </h2>
+              <p class="section-text fade-up">
+                Still wondering if we’re the real deal? Let our clients talk for
+                us. Check out what our clients have to say about their
+                experiences with Morphora Spaces.
+              </p>
+            </div>
+
+            <div class="testi-grid">
+              <div class="testi-feature fade-up">
+                <img
+                  src="assets/about-2.jpg"
+                  alt="Open-plan office designed by Morphora Spaces"
+                  loading="lazy"
+                />
+                <figure
+                  class="quote-card quote-card--overlay testi-rotator"
+                  aria-roledescription="carousel"
+                  aria-label="Client testimonials"
+                >
+                  <div class="testi-slides" aria-live="polite">
+                    <div class="testi-slide is-active">
+                      <blockquote>
+                        Morphora delivered our new office in exactly 60 days,
+                        without a single surprise on budget. The team now loves
+                        coming to work.
+                      </blockquote>
+                      <figcaption>
+                        <span class="avatar avatar--initials" aria-hidden="true"
+                          >RM</span
+                        >
+                        <span
+                          ><strong>Rohan Mehta</strong
+                          ><small>COO, FinEdge Solutions</small></span
+                        >
+                        <svg
+                          class="quote-mark"
+                          viewBox="0 0 40 28"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"
+                          />
+                        </svg>
+                      </figcaption>
+                    </div>
+                    <div class="testi-slide" aria-hidden="true">
+                      <blockquote>
+                        From the first site visit to handover, every detail was
+                        handled. The live progress updates made the whole
+                        process completely stress-free.
+                      </blockquote>
+                      <figcaption>
+                        <span class="avatar avatar--initials" aria-hidden="true"
+                          >AI</span
+                        >
+                        <span
+                          ><strong>Ananya Iyer</strong
+                          ><small>HR Director, Brightpath Tech</small></span
+                        >
+                        <svg
+                          class="quote-mark"
+                          viewBox="0 0 40 28"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"
+                          />
+                        </svg>
+                      </figcaption>
+                    </div>
+                    <div class="testi-slide" aria-hidden="true">
+                      <blockquote>
+                        They understood our brand instantly. The reception and
+                        breakout zones feel like us, and clients notice it the
+                        moment they walk in.
+                      </blockquote>
+                      <figcaption>
+                        <span class="avatar avatar--initials" aria-hidden="true"
+                          >VS</span
+                        >
+                        <span
+                          ><strong>Vikram Shah</strong
+                          ><small>Founder, Lumen Studio</small></span
+                        >
+                        <svg
+                          class="quote-mark"
+                          viewBox="0 0 40 28"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"
+                          />
+                        </svg>
+                      </figcaption>
+                    </div>
+                    <div class="testi-slide" aria-hidden="true">
+                      <blockquote>
+                        We expanded to a second floor with Morphora and the
+                        quality matched the first project perfectly. Reliable,
+                        fast and thoughtful.
+                      </blockquote>
+                      <figcaption>
+                        <span class="avatar avatar--initials" aria-hidden="true"
+                          >NK</span
+                        >
+                        <span
+                          ><strong>Neha Kapoor</strong
+                          ><small>Admin Head, Corvex Global</small></span
+                        >
+                        <svg
+                          class="quote-mark"
+                          viewBox="0 0 40 28"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"
+                          />
+                        </svg>
+                      </figcaption>
+                    </div>
+                    <div class="testi-slide" aria-hidden="true">
+                      <blockquote>
+                        The space planning gave us 30% more seating without
+                        feeling crowded. Smart design, clean execution and a
+                        team that truly listens.
+                      </blockquote>
+                      <figcaption>
+                        <span class="avatar avatar--initials" aria-hidden="true"
+                          >AD</span
+                        >
+                        <span
+                          ><strong>Arjun Desai</strong
+                          ><small>Managing Partner, Desai & Co.</small></span
+                        >
+                        <svg
+                          class="quote-mark"
+                          viewBox="0 0 40 28"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"
+                          />
+                        </svg>
+                      </figcaption>
+                    </div>
                   </div>
-                  <div class="testi-slide" aria-hidden="true">
-                    <blockquote>From the first site visit to handover, every detail was handled. The live progress updates made the whole process completely stress-free.</blockquote>
-                    <figcaption>
-                      <span class="avatar avatar--initials" aria-hidden="true">AI</span>
-                      <span><strong>Ananya Iyer</strong><small>HR Director, Brightpath Tech</small></span>
-                      <svg class="quote-mark" viewBox="0 0 40 28" aria-hidden="true"><path d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"/></svg>
-                    </figcaption>
+                  <div class="testi-dots">
+                    <button
+                      type="button"
+                      class="testi-dot is-active"
+                      aria-label="Show testimonial 1"
+                    ></button
+                    ><button
+                      type="button"
+                      class="testi-dot"
+                      aria-label="Show testimonial 2"
+                    ></button
+                    ><button
+                      type="button"
+                      class="testi-dot"
+                      aria-label="Show testimonial 3"
+                    ></button
+                    ><button
+                      type="button"
+                      class="testi-dot"
+                      aria-label="Show testimonial 4"
+                    ></button
+                    ><button
+                      type="button"
+                      class="testi-dot"
+                      aria-label="Show testimonial 5"
+                    ></button>
                   </div>
-                  <div class="testi-slide" aria-hidden="true">
-                    <blockquote>They understood our brand instantly. The reception and breakout zones feel like us, and clients notice it the moment they walk in.</blockquote>
-                    <figcaption>
-                      <span class="avatar avatar--initials" aria-hidden="true">VS</span>
-                      <span><strong>Vikram Shah</strong><small>Founder, Lumen Studio</small></span>
-                      <svg class="quote-mark" viewBox="0 0 40 28" aria-hidden="true"><path d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"/></svg>
-                    </figcaption>
+                </figure>
+              </div>
+
+              <div class="impact">
+                <p class="eyebrow fade-up">Every Space Count</p>
+                <div class="stats stats--grid fade-up">
+                  <div>
+                    <strong data-count="2" data-suffix="M+">2M+</strong
+                    ><span>Sq. Ft. Of Office Space Designed</span>
                   </div>
-                  <div class="testi-slide" aria-hidden="true">
-                    <blockquote>We expanded to a second floor with Morphora and the quality matched the first project perfectly. Reliable, fast and thoughtful.</blockquote>
-                    <figcaption>
-                      <span class="avatar avatar--initials" aria-hidden="true">NK</span>
-                      <span><strong>Neha Kapoor</strong><small>Admin Head, Corvex Global</small></span>
-                      <svg class="quote-mark" viewBox="0 0 40 28" aria-hidden="true"><path d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"/></svg>
-                    </figcaption>
+                  <div>
+                    <strong data-count="10" data-suffix="+">10+</strong
+                    ><span>Cities accessing our services worldwide</span>
                   </div>
-                  <div class="testi-slide" aria-hidden="true">
-                    <blockquote>The space planning gave us 30% more seating without feeling crowded. Smart design, clean execution and a team that truly listens.</blockquote>
-                    <figcaption>
-                      <span class="avatar avatar--initials" aria-hidden="true">AD</span>
-                      <span><strong>Arjun Desai</strong><small>Managing Partner, Desai & Co.</small></span>
-                      <svg class="quote-mark" viewBox="0 0 40 28" aria-hidden="true"><path d="M0 0h16v14l-6 14H2l5-14H0zM22 0h16v14l-6 14h-8l5-14h-7z"/></svg>
-                    </figcaption>
+                  <div>
+                    <strong data-count="150" data-suffix="+">150+</strong
+                    ><span>Office Spaces Designed and Built</span>
+                  </div>
+                  <div>
+                    <strong data-count="100" data-suffix="%">100%</strong
+                    ><span>Client Retention for Subsequent Office Spaces</span>
                   </div>
                 </div>
-                <div class="testi-dots"><button type="button" class="testi-dot is-active" aria-label="Show testimonial 1"></button><button type="button" class="testi-dot" aria-label="Show testimonial 2"></button><button type="button" class="testi-dot" aria-label="Show testimonial 3"></button><button type="button" class="testi-dot" aria-label="Show testimonial 4"></button><button type="button" class="testi-dot" aria-label="Show testimonial 5"></button></div>
-              </figure>
-            </div>
-
-            <div class="impact">
-              <p class="eyebrow fade-up">Every Space Count</p>
-              <div class="stats stats--grid fade-up">
-                <div><strong data-count="2" data-suffix="M+">2M+</strong><span>Sq. Ft. Of Office Space Designed</span></div>
-                <div><strong data-count="10" data-suffix="+">10+</strong><span>Cities accessing our services worldwide</span></div>
-                <div><strong data-count="150" data-suffix="+">150+</strong><span>Office Spaces Designed and Built</span></div>
-                <div><strong data-count="100" data-suffix="%">100%</strong><span>Client Retention for Subsequent Office Spaces</span></div>
-              </div>
-              <div class="impact-cta fade-up">
-                <h3>Transform Your Office Space <span>in 60 Days</span></h3>
-                <a href="#enquire" class="btn btn-dark" data-enquire>Consult Now</a>
+                <div class="impact-cta fade-up">
+                  <h3>Transform Your Office Space <span>in 60 Days</span></h3>
+                  <a href="#enquire" class="btn btn-dark" data-enquire
+                    >Consult Now</a
+                  >
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- ============ PARTNERS ============ -->
-      <section class="section partners" id="partners">
-        <div class="container">
-          <div class="section-head section-head--center">
-            <p class="eyebrow fade-up">Partners</p>
-            <h2 class="section-title fade-up"><span>Our Vendor Partners</span></h2>
-            <p class="section-text fade-up">Trusted, industry-leading brands behind every office we design and deliver, built with quality materials that last.</p>
-          </div>
-        </div>
-        <div class="marquee fade-up" aria-label="Vendor partner logos">
-          <div class="marquee-track">
-            <img src="assets/partners/kubik-1.png" alt="Kubik" />
-            <img src="assets/partners/armstrong.png" alt="Armstrong" />
-            <img src="assets/partners/polycab.png" alt="Polycab" />
-            <img src="assets/partners/honeywell.png" alt="Honeywell" />
-            <img src="assets/partners/legrand.png" alt="Legrand" />
-            <img src="assets/partners/saint-gobain.png" alt="Saint-Gobain" />
-            <img src="assets/partners/gyproc.png" alt="Gyproc" />
-            <img src="assets/partners/philips.png" alt="Philips" />
-            <img src="assets/partners/wipro.png" alt="Wipro" />
-            <img src="assets/partners/daikin.png" alt="Daikin" />
-            <img src="assets/partners/feather-lite.png" alt="Featherlite" />
-            <img src="assets/partners/amardeep-designs.png" alt="Amardeep Designs" />
-            <img src="assets/partners/windor.png" alt="Windor" />
-            <img src="assets/partners/welspun.png" alt="Welspun" />
-            <img src="assets/partners/merino-laminates-ltd-vector.png" alt="Merino Laminates" />
-            <img src="assets/partners/greenlam.png" alt="Greenlam" />
-            <img src="assets/partners/hikvision.png" alt="Hikvision" />
-            <img src="assets/partners/commscope.png" alt="CommScope" />
-            <img src="assets/partners/asian-paints.png" alt="Asian Paints" />
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ BLOGS ============ -->
-      <section class="section blog" id="blogs">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow fade-up">Blogs</p>
+        <!-- ============ PARTNERS ============ -->
+        <section class="section partners" id="partners">
+          <div class="container">
+            <div class="section-head section-head--center">
+              <p class="eyebrow fade-up">Partners</p>
               <h2 class="section-title fade-up">
-                <span>Ideas &amp; Insights for</span>
-                <span>Smarter Workspaces</span>
+                <span>Our Vendor Partners</span>
               </h2>
-            </div>
-            <div class="section-head-aside fade-up">
-              <p>Fresh thinking on office design, workplace trends and the details that help teams thrive.</p>
-              <a href="https://morphoraspaces.com/resources/" class="link-arrow">View All Blogs
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </a>
+              <p class="section-text fade-up">
+                Trusted, industry-leading brands behind every office we design
+                and deliver, built with quality materials that last.
+              </p>
             </div>
           </div>
-
-          <div class="blog-grid blog-grid--3">
-            <article class="post fade-up">
-              <a class="post-img" href="https://morphoraspaces.com/natural-light-in-office-design/"><img src="assets/blog-1.jpg" alt="Natural light in modern office design" loading="lazy" /></a>
-              <h3>The Powerful Impact of Natural Light in Office Design: How It Shapes a Modern Office</h3>
-              <p class="post-excerpt">Natural light does more than […]</p>
-              <a href="https://morphoraspaces.com/natural-light-in-office-design/" class="link-arrow link-arrow--sm">Know More
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </a>
-            </article>
-            <article class="post fade-up">
-              <a class="post-img" href="https://morphoraspaces.com/smart-office-design-technology-modern/"><img src="assets/blog-2.jpg" alt="Smart office design technology" loading="lazy" /></a>
-              <h3>Smart Office Design: Technology Every Modern Workspace Should Consider</h3>
-              <p class="post-excerpt">Smart Office Design is no longer limited to adding screens or […]</p>
-              <a href="https://morphoraspaces.com/smart-office-design-technology-modern/" class="link-arrow link-arrow--sm">Know More
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </a>
-            </article>
-            <article class="post fade-up">
-              <a class="post-img" href="https://morphoraspaces.com/minimalist-office-design/"><img src="assets/blog-3.jpg" alt="Minimalist vs maximalist office design" loading="lazy" /></a>
-              <h3>Minimalist vs Maximalist Office Design: Which Style Works for Your Business?</h3>
-              <p class="post-excerpt">Minimalist Office Design and Maximalist Office Design represent two […]</p>
-              <a href="https://morphoraspaces.com/minimalist-office-design/" class="link-arrow link-arrow--sm">Know More
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </a>
-            </article>
-            <article class="post fade-up">
-              <a class="post-img" href="https://morphoraspaces.com/office-design-trends-modern-workspaces/"><img src="assets/blog-4.jpg" alt="Office design trends changing modern workspaces" loading="lazy" /></a>
-              <h3>Office Design Trends That Are Changing Modern Workspaces</h3>
-              <p class="post-excerpt">Office Design Trends are moving beyond rows of assigned desks toward workplaces […]</p>
-              <a href="https://morphoraspaces.com/office-design-trends-modern-workspaces/" class="link-arrow link-arrow--sm">Know More
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </a>
-            </article>
-            <article class="post fade-up">
-              <a class="post-img" href="https://morphoraspaces.com/psychology-of-office-colours-work-zones-jpg/"><img src="assets/blog-5.jpg" alt="The psychology of office colours" loading="lazy" /></a>
-              <h3>The Psychology of Office Colours: Choosing Colours for Different Work Zones</h3>
-              <p class="post-excerpt">Office Colours can influence how a workplace feels and […]</p>
-              <a href="https://morphoraspaces.com/psychology-of-office-colours-work-zones-jpg/" class="link-arrow link-arrow--sm">Know More
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </a>
-            </article>
-            <article class="post fade-up">
-              <a class="post-img" href="https://morphoraspaces.com/office-interior-design-in-60-days/"><img src="assets/blog-6.jpg" alt="Office interior design in 60 days" loading="lazy" /></a>
-              <h3>How We Design Your Office in 60 Days | Step-by-Step Process</h3>
-              <p class="post-excerpt">Designing and delivering a complete office within 60 days requires a […]</p>
-              <a href="https://morphoraspaces.com/office-interior-design-in-60-days/" class="link-arrow link-arrow--sm">Know More
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ FAQ ============ -->
-      <section class="section faq" id="faq">
-        <div class="container faq-grid">
-          <div class="faq-intro">
-            <p class="eyebrow fade-up">Got Questions?</p>
-            <h2 class="section-title fade-up">
-              <span>Frequently Asked</span>
-              <span>Questions</span>
-            </h2>
-            <p class="faq-lead fade-up">Everything you need to know about designing and building your office with Morphora Spaces.</p>
-            <a href="#enquire" class="btn btn-dark fade-up" data-enquire>Still Have Questions? Talk to Our Team</a>
-          </div>
-
-          <div class="faq-list">
-            <details class="faq-item fade-up is-open" open>
-              <summary>What makes Morphora Spaces different from other office interior design companies?<span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-answer"><p>At Morphora Spaces, we go beyond aesthetics. Our team blends creative interior design with strategic space planning to deliver high-performance office environments, completed within just 60 days. We focus on functionality, brand alignment, and future-ready workspaces.</p></div>
-            </details>
-            <details class="faq-item fade-up">
-              <summary>How long does it take to design and build a modern office with Morphora?<span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-answer"><p>We specialize in delivering complete office transformations in 60 days. From concept to execution, including design, procurement, and construction, our streamlined process ensures minimal downtime and maximum efficiency.</p></div>
-            </details>
-            <details class="faq-item fade-up">
-              <summary>Do you offer office interior design services outside Mumbai or Thane?<span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-answer"><p>Yes, we serve clients across Mumbai, Thane, Navi Mumbai, and other major cities in India. Our team is equipped to handle both on-site and remote project management depending on location and scale.</p></div>
-            </details>
-            <details class="faq-item fade-up">
-              <summary>What is included in your Design &amp; Build service for office interiors?<span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-answer"><p>Our comprehensive Design &amp; Build service covers everything from concept development, 3D renders, layout planning, electrical and civil works, furniture procurement, to final execution. We ensure a complete and stress-free experience for modern workplaces.</p></div>
-            </details>
-            <details class="faq-item fade-up">
-              <summary>Can you help us find the right office space before designing it?<span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-answer"><p>Yes, through our Real Estate Advisory services, we assist clients in identifying, evaluating, and finalizing ideal office locations. This ensures the space aligns with your operational needs and brand identity before we begin the design phase.</p></div>
-            </details>
-            <details class="faq-item fade-up">
-              <summary>What kind of businesses do you work with for office interiors?<span class="faq-icon" aria-hidden="true"></span></summary>
-              <div class="faq-answer"><p>We work with a wide range of businesses including corporate offices, startups, co-working spaces, and professional service firms. Each office interior project is tailored to match the company’s goals, work culture, and industry-specific needs to create a productive and inspiring environment.</p></div>
-            </details>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- ============ FOOTER ============ -->
-    <footer class="footer" id="contact">
-      <div class="container">
-        <div class="footer-cta">
-          <div>
-            <p class="eyebrow eyebrow--light fade-up">Reach Us</p>
-            <h2 class="section-title fade-up">
-              <span>Get your Ideal office</span>
-              <span>In 60 Days!</span>
-            </h2>
-            <p class="footer-cta-text fade-up">Discover Our Unmatched Expertise in Elevating Office Spaces to Global Standards of Excellence.</p>
-          </div>
-          <div class="footer-cta-side fade-up">
-            <a href="tel:+917719155155" class="footer-phone">+91 77191 55155</a>
-            <a href="mailto:hello@morphoraspaces.com" class="footer-email">hello@morphoraspaces.com</a>
-            <a href="#enquire" class="btn btn-light" data-enquire>Consult Now</a>
-          </div>
-        </div>
-
-        <div class="footer-cols footer-cols--site">
-          <div class="footer-col footer-col--brand">
-            <a href="#top" class="footer-logo" aria-label="Morphora Spaces home"><img src="assets/logo-black.png" alt="" width="34" height="38" /><span>Morphora Spaces</span></a>
-            <p>At Morphora Spaces, we don’t just design interiors we challenge conventions. By blending creativity with strategy, we deliver transformative spaces that go far beyond aesthetics.</p>
-            <div class="socials">
-              <a href="https://wa.me/917719155155?text=Hi%20Morphora%20Spaces%2C%20I%27d%20like%20to%20know%20more%20about%20your%20office%20design%20%26%20build%20services." aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 448 512" aria-hidden="true" class="brand-icon"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></a>
-              <a href="https://www.instagram.com/morphoraspaces/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 448 512" aria-hidden="true" class="brand-icon"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
-              <a href="#" aria-label="Facebook"><svg viewBox="0 0 320 512" aria-hidden="true" class="brand-icon"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a>
-              <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 512 512" aria-hidden="true" class="brand-icon"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
-              <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" class="brand-icon"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+          <div class="marquee fade-up" aria-label="Vendor partner logos">
+            <div class="marquee-track">
+              <img src="assets/partners/kubik-1.png" alt="Kubik" />
+              <img src="assets/partners/armstrong.png" alt="Armstrong" />
+              <img src="assets/partners/polycab.png" alt="Polycab" />
+              <img src="assets/partners/honeywell.png" alt="Honeywell" />
+              <img src="assets/partners/legrand.png" alt="Legrand" />
+              <img src="assets/partners/saint-gobain.png" alt="Saint-Gobain" />
+              <img src="assets/partners/gyproc.png" alt="Gyproc" />
+              <img src="assets/partners/philips.png" alt="Philips" />
+              <img src="assets/partners/wipro.png" alt="Wipro" />
+              <img src="assets/partners/daikin.png" alt="Daikin" />
+              <img src="assets/partners/feather-lite.png" alt="Featherlite" />
+              <img
+                src="assets/partners/amardeep-designs.png"
+                alt="Amardeep Designs"
+              />
+              <img src="assets/partners/windor.png" alt="Windor" />
+              <img src="assets/partners/welspun.png" alt="Welspun" />
+              <img
+                src="assets/partners/merino-laminates-ltd-vector.png"
+                alt="Merino Laminates"
+              />
+              <img src="assets/partners/greenlam.png" alt="Greenlam" />
+              <img src="assets/partners/hikvision.png" alt="Hikvision" />
+              <img src="assets/partners/commscope.png" alt="CommScope" />
+              <img src="assets/partners/asian-paints.png" alt="Asian Paints" />
             </div>
           </div>
-          <div class="footer-col">
-            <h4>Quick Links</h4>
-            <ul>
-              <li><a href="#top">Home</a></li>
-              <li><a href="https://morphoraspaces.com/about/">About Us</a></li>
-              <li><a href="https://morphoraspaces.com/real-estate/">Real Estate</a></li>
-              <li><a href="https://morphoraspaces.com/pmc/">PMC</a></li>
-              <li><a href="https://morphoraspaces.com/portfolio/">Portfolio</a></li>
-              <li><a href="https://morphoraspaces.com/careers">Careers</a></li>
-            </ul>
+        </section>
+
+        <!-- ============ BLOGS ============ -->
+        <section class="section blog" id="blogs">
+          <div class="container">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow fade-up">Blogs</p>
+                <h2 class="section-title fade-up">
+                  <span>Ideas &amp; Insights for</span>
+                  <span>Smarter Workspaces</span>
+                </h2>
+              </div>
+              <div class="section-head-aside fade-up">
+                <p>
+                  Fresh thinking on office design, workplace trends and the
+                  details that help teams thrive.
+                </p>
+                <a
+                  href="https://morphoraspaces.com/resources/"
+                  class="link-arrow"
+                  >View All Blogs
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="blog-grid blog-grid--3">
+              <article class="post fade-up">
+                <a
+                  class="post-img"
+                  href="https://morphoraspaces.com/natural-light-in-office-design/"
+                  ><img
+                    src="assets/blog-1.jpg"
+                    alt="Natural light in modern office design"
+                    loading="lazy"
+                /></a>
+                <h3>
+                  The Powerful Impact of Natural Light in Office Design: How It
+                  Shapes a Modern Office
+                </h3>
+                <p class="post-excerpt">Natural light does more than […]</p>
+                <a
+                  href="https://morphoraspaces.com/natural-light-in-office-design/"
+                  class="link-arrow link-arrow--sm"
+                  >Know More
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </article>
+              <article class="post fade-up">
+                <a
+                  class="post-img"
+                  href="https://morphoraspaces.com/smart-office-design-technology-modern/"
+                  ><img
+                    src="assets/blog-2.jpg"
+                    alt="Smart office design technology"
+                    loading="lazy"
+                /></a>
+                <h3>
+                  Smart Office Design: Technology Every Modern Workspace Should
+                  Consider
+                </h3>
+                <p class="post-excerpt">
+                  Smart Office Design is no longer limited to adding screens or
+                  […]
+                </p>
+                <a
+                  href="https://morphoraspaces.com/smart-office-design-technology-modern/"
+                  class="link-arrow link-arrow--sm"
+                  >Know More
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </article>
+              <article class="post fade-up">
+                <a
+                  class="post-img"
+                  href="https://morphoraspaces.com/minimalist-office-design/"
+                  ><img
+                    src="assets/blog-3.jpg"
+                    alt="Minimalist vs maximalist office design"
+                    loading="lazy"
+                /></a>
+                <h3>
+                  Minimalist vs Maximalist Office Design: Which Style Works for
+                  Your Business?
+                </h3>
+                <p class="post-excerpt">
+                  Minimalist Office Design and Maximalist Office Design
+                  represent two […]
+                </p>
+                <a
+                  href="https://morphoraspaces.com/minimalist-office-design/"
+                  class="link-arrow link-arrow--sm"
+                  >Know More
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </article>
+              <article class="post fade-up">
+                <a
+                  class="post-img"
+                  href="https://morphoraspaces.com/office-design-trends-modern-workspaces/"
+                  ><img
+                    src="assets/blog-4.jpg"
+                    alt="Office design trends changing modern workspaces"
+                    loading="lazy"
+                /></a>
+                <h3>
+                  Office Design Trends That Are Changing Modern Workspaces
+                </h3>
+                <p class="post-excerpt">
+                  Office Design Trends are moving beyond rows of assigned desks
+                  toward workplaces […]
+                </p>
+                <a
+                  href="https://morphoraspaces.com/office-design-trends-modern-workspaces/"
+                  class="link-arrow link-arrow--sm"
+                  >Know More
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </article>
+              <article class="post fade-up">
+                <a
+                  class="post-img"
+                  href="https://morphoraspaces.com/psychology-of-office-colours-work-zones-jpg/"
+                  ><img
+                    src="assets/blog-5.jpg"
+                    alt="The psychology of office colours"
+                    loading="lazy"
+                /></a>
+                <h3>
+                  The Psychology of Office Colours: Choosing Colours for
+                  Different Work Zones
+                </h3>
+                <p class="post-excerpt">
+                  Office Colours can influence how a workplace feels and […]
+                </p>
+                <a
+                  href="https://morphoraspaces.com/psychology-of-office-colours-work-zones-jpg/"
+                  class="link-arrow link-arrow--sm"
+                  >Know More
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </article>
+              <article class="post fade-up">
+                <a
+                  class="post-img"
+                  href="https://morphoraspaces.com/office-interior-design-in-60-days/"
+                  ><img
+                    src="assets/blog-6.jpg"
+                    alt="Office interior design in 60 days"
+                    loading="lazy"
+                /></a>
+                <h3>
+                  How We Design Your Office in 60 Days | Step-by-Step Process
+                </h3>
+                <p class="post-excerpt">
+                  Designing and delivering a complete office within 60 days
+                  requires a […]
+                </p>
+                <a
+                  href="https://morphoraspaces.com/office-interior-design-in-60-days/"
+                  class="link-arrow link-arrow--sm"
+                  >Know More
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </article>
+            </div>
           </div>
-          <div class="footer-col">
-            <h4>Locations We Serve</h4>
-            <ul>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-thane/">Office Interior Designer In Thane</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-pune/">Office Interior Designer In Pune</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-ahmedabad">Office Interior Designer In Ahmedabad</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-hyderabad/">Office Interior Designer In Hyderabad</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-chennai/">Office Interior Designer In Chennai</a></li>
-            </ul>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section class="section faq" id="faq">
+          <div class="container faq-grid">
+            <div class="faq-intro">
+              <p class="eyebrow fade-up">Got Questions?</p>
+              <h2 class="section-title fade-up">
+                <span>Frequently Asked</span>
+                <span>Questions</span>
+              </h2>
+              <p class="faq-lead fade-up">
+                Everything you need to know about designing and building your
+                office with Morphora Spaces.
+              </p>
+              <a href="#enquire" class="btn btn-dark fade-up" data-enquire
+                >Still Have Questions? Talk to Our Team</a
+              >
+            </div>
+
+            <div class="faq-list">
+              <details class="faq-item fade-up is-open" open>
+                <summary>
+                  What makes Morphora Spaces different from other office
+                  interior design companies?<span
+                    class="faq-icon"
+                    aria-hidden="true"
+                  ></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>
+                    At Morphora Spaces, we go beyond aesthetics. Our team blends
+                    creative interior design with strategic space planning to
+                    deliver high-performance office environments, completed
+                    within just 60 days. We focus on functionality, brand
+                    alignment, and future-ready workspaces.
+                  </p>
+                </div>
+              </details>
+              <details class="faq-item fade-up">
+                <summary>
+                  How long does it take to design and build a modern office with
+                  Morphora?<span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>
+                    We specialize in delivering complete office transformations
+                    in 60 days. From concept to execution, including design,
+                    procurement, and construction, our streamlined process
+                    ensures minimal downtime and maximum efficiency.
+                  </p>
+                </div>
+              </details>
+              <details class="faq-item fade-up">
+                <summary>
+                  Do you offer office interior design services outside Mumbai or
+                  Thane?<span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>
+                    Yes, we serve clients across Mumbai, Thane, Navi Mumbai, and
+                    other major cities in India. Our team is equipped to handle
+                    both on-site and remote project management depending on
+                    location and scale.
+                  </p>
+                </div>
+              </details>
+              <details class="faq-item fade-up">
+                <summary>
+                  What is included in your Design &amp; Build service for office
+                  interiors?<span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>
+                    Our comprehensive Design &amp; Build service covers
+                    everything from concept development, 3D renders, layout
+                    planning, electrical and civil works, furniture procurement,
+                    to final execution. We ensure a complete and stress-free
+                    experience for modern workplaces.
+                  </p>
+                </div>
+              </details>
+              <details class="faq-item fade-up">
+                <summary>
+                  Can you help us find the right office space before designing
+                  it?<span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>
+                    Yes, through our Real Estate Advisory services, we assist
+                    clients in identifying, evaluating, and finalizing ideal
+                    office locations. This ensures the space aligns with your
+                    operational needs and brand identity before we begin the
+                    design phase.
+                  </p>
+                </div>
+              </details>
+              <details class="faq-item fade-up">
+                <summary>
+                  What kind of businesses do you work with for office
+                  interiors?<span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>
+                    We work with a wide range of businesses including corporate
+                    offices, startups, co-working spaces, and professional
+                    service firms. Each office interior project is tailored to
+                    match the company’s goals, work culture, and
+                    industry-specific needs to create a productive and inspiring
+                    environment.
+                  </p>
+                </div>
+              </details>
+            </div>
           </div>
-          <div class="footer-col">
-            <h4>Locations we serve</h4>
-            <ul>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-mumbai/">Office Interior Designer In Mumbai</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-bhopal/">Office Interior Designer In Bhopal</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-kolkata/">Office Interior Designer In Kolkata</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-delhi/">Office Interior Designer In Delhi</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-bengaluru/">Office Interior Designer In Bengaluru</a></li>
-            </ul>
+        </section>
+      </main>
+
+      <!-- ============ FOOTER ============ -->
+      <footer class="footer" id="contact">
+        <div class="container">
+          <div class="footer-cta">
+            <div>
+              <p class="eyebrow eyebrow--light fade-up">Reach Us</p>
+              <h2 class="section-title fade-up">
+                <span>Get your Ideal office</span>
+                <span>In 60 Days!</span>
+              </h2>
+              <p class="footer-cta-text fade-up">
+                Discover Our Unmatched Expertise in Elevating Office Spaces to
+                Global Standards of Excellence.
+              </p>
+            </div>
+            <div class="footer-cta-side fade-up">
+              <a href="tel:+917719155155" class="footer-phone"
+                >+91 77191 55155</a
+              >
+              <a href="mailto:hello@morphoraspaces.com" class="footer-email"
+                >hello@morphoraspaces.com</a
+              >
+              <a href="#enquire" class="btn btn-light" data-enquire
+                >Consult Now</a
+              >
+            </div>
           </div>
-          <div class="footer-col">
-            <h4>Locations we serve</h4>
-            <ul>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-visakhapatnam/">Office Interior Designer In Visakhapatnam</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-amritsar/">Office Interior Designer In Amritsar</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-udaipur/">Office Interior Designer In Udaipur</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-surat/">Office Interior Designer In Surat</a></li>
-              <li><a href="https://morphoraspaces.com/office-interior-designer-in-rajkot/">Office Interior Designer In Rajkot</a></li>
-            </ul>
+
+          <div class="footer-cols footer-cols--site">
+            <div class="footer-col footer-col--brand">
+              <a
+                href="#top"
+                class="footer-logo"
+                aria-label="Morphora Spaces home"
+                ><img
+                  src="assets/logo-black.png"
+                  alt=""
+                  width="34"
+                  height="38"
+                /><span>Morphora Spaces</span></a
+              >
+              <p>
+                At Morphora Spaces, we don’t just design interiors we challenge
+                conventions. By blending creativity with strategy, we deliver
+                transformative spaces that go far beyond aesthetics.
+              </p>
+              <div class="socials">
+                <a
+                  href="https://wa.me/917719155155?text=Hi%20Morphora%20Spaces%2C%20I%27d%20like%20to%20know%20more%20about%20your%20office%20design%20%26%20build%20services."
+                  aria-label="WhatsApp"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg
+                    viewBox="0 0 448 512"
+                    aria-hidden="true"
+                    class="brand-icon"
+                  >
+                    <path
+                      d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+                    /></svg
+                ></a>
+                <a
+                  href="https://www.instagram.com/morphoraspaces/"
+                  aria-label="Instagram"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg
+                    viewBox="0 0 448 512"
+                    aria-hidden="true"
+                    class="brand-icon"
+                  >
+                    <path
+                      d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                    /></svg
+                ></a>
+                <a href="#" aria-label="Facebook"
+                  ><svg
+                    viewBox="0 0 320 512"
+                    aria-hidden="true"
+                    class="brand-icon"
+                  >
+                    <path
+                      d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"
+                    /></svg
+                ></a>
+                <a href="#" aria-label="X (Twitter)"
+                  ><svg
+                    viewBox="0 0 512 512"
+                    aria-hidden="true"
+                    class="brand-icon"
+                  >
+                    <path
+                      d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+                    /></svg
+                ></a>
+                <a href="#" aria-label="LinkedIn"
+                  ><svg
+                    viewBox="0 0 448 512"
+                    aria-hidden="true"
+                    class="brand-icon"
+                  >
+                    <path
+                      d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"
+                    /></svg
+                ></a>
+              </div>
+            </div>
+            <div class="footer-col">
+              <h4>Quick Links</h4>
+              <ul>
+                <li><a href="#top">Home</a></li>
+                <li>
+                  <a href="https://morphoraspaces.com/about/">About Us</a>
+                </li>
+                <li>
+                  <a href="https://morphoraspaces.com/real-estate/"
+                    >Real Estate</a
+                  >
+                </li>
+                <li><a href="https://morphoraspaces.com/pmc/">PMC</a></li>
+                <li>
+                  <a href="https://morphoraspaces.com/portfolio/">Portfolio</a>
+                </li>
+                <li>
+                  <a href="https://morphoraspaces.com/careers">Careers</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Locations We Serve</h4>
+              <ul>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-thane/"
+                    >Office Interior Designer In Thane</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-pune/"
+                    >Office Interior Designer In Pune</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-ahmedabad"
+                    >Office Interior Designer In Ahmedabad</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-hyderabad/"
+                    >Office Interior Designer In Hyderabad</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-chennai/"
+                    >Office Interior Designer In Chennai</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Locations we serve</h4>
+              <ul>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-mumbai/"
+                    >Office Interior Designer In Mumbai</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-bhopal/"
+                    >Office Interior Designer In Bhopal</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-kolkata/"
+                    >Office Interior Designer In Kolkata</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-delhi/"
+                    >Office Interior Designer In Delhi</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-bengaluru/"
+                    >Office Interior Designer In Bengaluru</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Locations we serve</h4>
+              <ul>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-visakhapatnam/"
+                    >Office Interior Designer In Visakhapatnam</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-amritsar/"
+                    >Office Interior Designer In Amritsar</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-udaipur/"
+                    >Office Interior Designer In Udaipur</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-surat/"
+                    >Office Interior Designer In Surat</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://morphoraspaces.com/office-interior-designer-in-rajkot/"
+                    >Office Interior Designer In Rajkot</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p class="footer-wordmark" aria-hidden="true">Morphora Spaces</p>
+            <div class="footer-meta">
+              <a href="https://morphoraspaces.com/sitemap_index.xml"
+                >Site Map</a
+              >
+              <p class="copyright">&copy; 2025 All Rights Reserved</p>
+              <a href="#top" class="to-top"
+                >Scroll to Top
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 20V5M6 11l6-6 6 6" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
+      </footer>
+    </div>
 
-        <div class="footer-bottom">
-          <p class="footer-wordmark" aria-hidden="true">Morphora Spaces</p>
-          <div class="footer-meta">
-            <a href="https://morphoraspaces.com/sitemap_index.xml">Site Map</a>
-            <p class="copyright">&copy; 2025 All Rights Reserved</p>
-            <a href="#top" class="to-top">Scroll to Top
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg>
-            </a>
-          </div>
-        </div>
-      </div>
-    </footer>
-  </div>
+    <!-- ============ ENQUIRY POPUP ============ -->
+    <dialog class="enquire" id="enquire" aria-labelledby="enquire-title">
+      <button
+        class="enquire-close"
+        type="button"
+        aria-label="Close"
+        data-close
+      ></button>
+      <img
+        src="assets/logo-black.png"
+        alt=""
+        class="enquire-logo"
+        width="40"
+        height="44"
+      />
+      <h2 id="enquire-title">
+        Get your Premium office in <span>60 Days!</span>
+      </h2>
+      <form class="callback-form" novalidate>
+        <label for="cb-name">Name <span aria-hidden="true">*</span></label>
+        <input
+          id="cb-name"
+          name="name"
+          type="text"
+          autocomplete="name"
+          required
+        />
+        <label for="cb-company">Company Name</label>
+        <input
+          id="cb-company"
+          name="company"
+          type="text"
+          autocomplete="organization"
+        />
+        <label for="cb-mobile"
+          >Mobile Number <span aria-hidden="true">*</span></label
+        >
+        <input
+          id="cb-mobile"
+          name="mobile"
+          type="tel"
+          autocomplete="tel"
+          inputmode="tel"
+          pattern="[0-9+\s\-]{8,15}"
+          required
+        />
+        <button type="submit" class="btn btn-dark">Get a Callback!</button>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
 
-  <!-- ============ ENQUIRY POPUP ============ -->
-  <dialog class="enquire" id="enquire" aria-labelledby="enquire-title">
-    <button class="enquire-close" type="button" aria-label="Close" data-close></button>
-    <img src="assets/logo-black.png" alt="" class="enquire-logo" width="40" height="44" />
-    <h2 id="enquire-title">Get your Premium office in <span>60 Days!</span></h2>
-    <form class="callback-form" novalidate>
-      <label for="cb-name">Name <span aria-hidden="true">*</span></label>
-      <input id="cb-name" name="name" type="text" autocomplete="name" required />
-      <label for="cb-company">Company Name</label>
-      <input id="cb-company" name="company" type="text" autocomplete="organization" />
-      <label for="cb-mobile">Mobile Number <span aria-hidden="true">*</span></label>
-      <input id="cb-mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+\s\-]{8,15}" required />
-      <button type="submit" class="btn btn-dark">Get a Callback!</button>
-      <p class="form-msg" role="status" aria-live="polite"></p>
-    </form>
-  </dialog>
-
-  <script src="js/main.js"></script>
-</body>
+    <script src="js/main.js"></script>
+  </body>
 </html>
