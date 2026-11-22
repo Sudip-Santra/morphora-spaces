@@ -90,9 +90,9 @@
 .about .link-arrow { margin-top: 44px; }
 
 .about-img { position: absolute; object-fit: cover; will-change: transform; }
-.about-img--1 { width: 10%;  aspect-ratio: 139 / 125; top: 10%; left: 11%; filter: blur(3px); opacity: .9; }
+.about-img--1 { width: 10%;  aspect-ratio: 139 / 125; top: 10%; left: 11%; }
 .about-img--2 { width: 15%;  aspect-ratio: 207 / 185; bottom: 8%; left: var(--side); }
-.about-img--3 { width: 11.5%; aspect-ratio: 155 / 142; top: 32%; right: 12%; filter: blur(3px); opacity: .9; }
+.about-img--3 { width: 11.5%; aspect-ratio: 155 / 142; top: 32%; right: 12%; }
 .about-img--4 { width: 13.5%; aspect-ratio: 184 / 165; bottom: 6%; right: var(--side); }
 
 /* =====================================================================
@@ -220,25 +220,24 @@
 /* =====================================================================
    BLOG
    ===================================================================== */
-.blog-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.blog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .post {
   border: 1px solid rgba(60,50,40,.2);
-  padding: 28px 0 24px 20px;
-  display: grid; grid-template-columns: 108px 1fr;
+  padding: 20px;
+  display: flex; flex-direction: column;
   transition: background-color .35s ease;
 }
 .post:hover { background: var(--white); }
-.post-date { display: flex; flex-direction: column; gap: 14px; font-size: 15px; color: var(--ink-soft); }
-.post-date strong { font-size: 26px; font-weight: 500; color: var(--ink); }
-.post-img { aspect-ratio: 501 / 281; overflow: hidden; }
+.post-date { display: flex; align-items: baseline; gap: 8px; font-size: 14px; color: var(--ink-soft); margin-bottom: 18px; }
+.post-date strong { font-size: 24px; font-weight: 500; color: var(--ink); }
+.post-img { aspect-ratio: 4 / 3; overflow: hidden; }
 .post-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
 .post:hover .post-img img { transform: scale(1.05); }
 .post h3 {
-  grid-column: 1 / -1;
-  font-size: clamp(19px, 1.6vw, 23px); font-weight: 400; line-height: 1.45; letter-spacing: -0.015em;
-  margin: 40px 20px 30px 0; max-width: 460px;
+  font-size: 18px; font-weight: 400; line-height: 1.45; letter-spacing: -0.015em;
+  margin: 22px 0 24px;
 }
-.post .link-arrow { grid-column: 1 / -1; justify-self: end; margin-right: 20px; }
+.post .link-arrow { margin-top: auto; align-self: flex-end; }
 
 /* =====================================================================
    FOOTER
@@ -317,6 +316,10 @@
 /* =====================================================================
    RESPONSIVE — new sections
    ===================================================================== */
+@media (max-width: 1100px) {
+  .blog-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 1024px) {
   .testi-grid { grid-template-columns: 1fr; }
   .footer-cols { grid-template-columns: 1fr 1fr; }
@@ -332,7 +335,7 @@
   .about-content { margin: 0 auto 40px; }
   .about-img--1, .about-img--3 { display: none; }
   .about-img--2, .about-img--4 { position: static; width: calc(50% - 22px); display: inline-block; margin: 0 6px; transform: none !important; }
-  .services-grid, .process-grid, .blog-grid { grid-template-columns: 1fr; }
+  .services-grid, .process-grid { grid-template-columns: 1fr; }
   .service-card + .service-card { border-left: 0; border-top: 1px solid rgba(60,50,40,.18); }
   .step { border-left: 0; border-top: 1px solid rgba(60,50,40,.22); padding: 26px 0 40px; }
   .step-icon { margin: 28px 0 24px; }
@@ -345,10 +348,7 @@
   .footer-col + .footer-col { border-left: 0; padding-left: 0; border-top: 1px solid rgba(246,241,234,.14); }
   .footer-col { padding: 36px 0; }
   .stats { gap: 24px; justify-content: space-between; }
-  .post { grid-template-columns: 1fr; padding: 20px; }
-  .post-date { flex-direction: row; align-items: baseline; gap: 8px; margin-bottom: 16px; }
-  .post h3 { margin: 24px 0 20px; }
-  .post .link-arrow { margin-right: 0; }
+  .blog-grid { grid-template-columns: 1fr; }
   .quote-card blockquote { font-size: 16px; }
   .quote-card--overlay { position: static; }
   .testi-feature { aspect-ratio: auto; }
