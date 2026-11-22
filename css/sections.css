@@ -673,3 +673,14 @@
 /* projects slider: grab hand, closed hand while dragging */
 .projects-track, .projects-track a { cursor: pointer; }
 .projects-track.is-dragging, .projects-track.is-dragging * { cursor: grabbing; user-select: none; }
+
+/* process steps: big faded number instead of label + icon */
+.process-grid--4 .step { padding-top: 30px; }
+.process-grid--4 .step p.step-num {
+  font-size: clamp(64px, 6vw, 96px); font-weight: 500; line-height: 1;
+  letter-spacing: -0.05em; text-transform: none;
+  color: var(--ink); opacity: .12;
+  margin: 0 0 28px;
+  transition: opacity .4s ease, transform .5s cubic-bezier(.2,.7,.2,1);
+}
+.process-grid--4 .step:hover p.step-num { opacity: .3; transform: translateY(-4px); }
