@@ -684,3 +684,42 @@
   transition: opacity .4s ease, transform .5s cubic-bezier(.2,.7,.2,1);
 }
 .process-grid--4 .step:hover p.step-num { opacity: .3; transform: translateY(-4px); }
+
+/* =====================================================================
+   TESTIMONIAL ROTATOR
+   ===================================================================== */
+.testi-rotator { gap: 0; }
+.testi-slides { display: grid; }
+.testi-slide {
+  grid-area: 1 / 1;                        /* stack all slides; box keeps the tallest height */
+  display: flex; flex-direction: column; justify-content: space-between; gap: 40px;
+  opacity: 0; transform: translateY(10px); visibility: hidden;
+  transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1), visibility 0s linear .6s;
+}
+.testi-slide.is-active {
+  opacity: 1; transform: none; visibility: visible;
+  transition: opacity .6s ease .15s, transform .6s cubic-bezier(.2,.7,.2,1) .15s, visibility 0s;
+}
+.quote-card figcaption .avatar--initials {
+  display: grid; place-items: center; flex-shrink: 0;
+  background: var(--ink); color: var(--cream);
+  font-size: 15px; font-weight: 600; letter-spacing: .02em;
+}
+.testi-dots { display: flex; gap: 8px; margin-top: 18px; }
+.testi-dot {
+  position: relative; overflow: hidden;
+  width: 22px; height: 3px; border: 0; padding: 0; border-radius: 2px; cursor: pointer;
+  background: rgba(60,50,40,.18);
+  transition: width .4s ease;
+}
+.testi-dot.is-active { width: 44px; }
+.testi-dot.is-active::after {               /* 5s progress fill */
+  content: ""; position: absolute; inset: 0; background: var(--ink);
+  transform-origin: left; animation: testi-progress var(--testi-ms, 5000ms) linear forwards;
+}
+.testi-rotator.is-paused .testi-dot.is-active::after { animation-play-state: paused; }
+@keyframes testi-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .testi-slide, .testi-slide.is-active { transition: none; transform: none; }
+  .testi-dot.is-active::after { animation: none; transform: none; }
+}

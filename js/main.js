@@ -194,8 +194,6 @@ if (cbForm) {
   cbForm.addEventListener('input', e => e.target.classList.remove('invalid'));
 }
 
-// ---------- Footer year ----------
-document.getElementById('year').textContent = new Date().getFullYear();
 
 // ---------- FAQ accordion (smooth open/close, one at a time) ----------
 const faqItems = [...document.querySelectorAll('.faq-item')];
@@ -234,3 +232,32 @@ faqItems.forEach(item => {
     faqAnimate(item, opening);
   });
 });
+
+// ---------- Testimonial rotator (auto-advances every 5s, pauses on hover/focus) ----------
+const rotator = document.querySelector('.testi-rotator');
+if (rotator) {
+  const slides = [...rotator.querySelectorAll('.testi-slide')];
+  const dots = [...rotator.querySelectorAll('.testi-dot')];
+  const MS = 5000;
+  rotator.style.setProperty('--testi-ms', MS + 'ms');
+  let idx = 0, timer = null, paused = false;
+
+  const show = i => {
+    idx = (i + slides.length) % slides.length;
+    slides.forEach((s, k) => { s.classList.toggle('is-active', k === idx); s.setAttribute('aria-hidden', String(k !== idx)); });
+    dots.forEach((d, k) => {
+      d.classList.remove('is-active');
+      if (k === idx) { void d.offsetWidth; d.classList.add('is-active'); }   // restart progress bar
+    });
+  };
+  const start = () => { clearInterval(timer); if (!reduceMotion) timer = setInterval(() => { if (!paused) show(idx + 1); }, MS); };
+  const setPaused = p => { paused = p; rotator.classList.toggle('is-paused', p); };
+
+  dots.forEach((d, k) => d.addEventListener('click', () => { show(k); start(); }));
+  rotator.addEventListener('mouseenter', () => setPaused(true));
+  rotator.addEventListener('mouseleave', () => { setPaused(false); show(idx); start(); });
+  rotator.addEventListener('focusin', () => setPaused(true));
+  rotator.addEventListener('focusout', () => setPaused(false));
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { show(idx); start(); } });
+  start();
+}
