@@ -747,3 +747,8 @@ html { scroll-padding-top: 90px; }            /* in-page links land below the ba
   padding-top: 12px; padding-bottom: 12px;
 }
 .navbar:has(.mobile-menu:not([hidden])) { background: var(--cream); border-bottom-color: rgba(60,50,40,.12); }
+
+/* brand icons (Font Awesome Free brands, CC BY 4.0) */
+.socials .brand-icon { width: 18px; height: 18px; fill: currentColor; stroke: none; }
+.footer-col--brand .socials { flex-wrap: wrap; gap: 10px; }
+.footer-col--brand .socials a { width: 46px; height: 46px; }
