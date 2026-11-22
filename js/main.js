@@ -148,3 +148,41 @@ form.addEventListener('submit', e => {
 
 // ---------- Footer year ----------
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// ---------- FAQ accordion (smooth open/close, one at a time) ----------
+const faqItems = [...document.querySelectorAll('.faq-item')];
+const FAQ_EASE = 'cubic-bezier(.65,0,.35,1)';
+const FAQ_MS = reduceMotion ? 0 : 520;
+
+function faqAnimate(item, opening) {
+  const body = item.querySelector('.faq-answer');
+  // closed <details> content still reports a layout height, so a closed item starts from 0;
+  // an open (or mid-animation) item starts from whatever height it has right now
+  const start = item.open ? body.getBoundingClientRect().height : 0;
+  item._anim?.cancel();
+  item.classList.toggle('is-open', opening);
+  if (opening) item.open = true;
+  const end = opening ? body.scrollHeight : 0;
+  const anim = body.animate(
+    [{ height: `${start}px`, opacity: opening ? 0 : 1 },
+     { height: `${end}px`,   opacity: opening ? 1 : 0 }],
+    { duration: FAQ_MS, easing: FAQ_EASE }
+  );
+  item._anim = anim;
+  const done = () => {
+    if (item._anim !== anim) return;          // a newer click took over
+    if (!opening) item.open = false;
+    item._anim = null;
+  };
+  anim.onfinish = done;
+  setTimeout(done, FAQ_MS + 60);              // safety net if the finish event is skipped
+}
+
+faqItems.forEach(item => {
+  item.querySelector('summary').addEventListener('click', e => {
+    e.preventDefault();
+    const opening = !item.classList.contains('is-open');
+    if (opening) faqItems.forEach(o => o !== item && o.classList.contains('is-open') && faqAnimate(o, false));
+    faqAnimate(item, opening);
+  });
+});
