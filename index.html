@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nestora — Interior Design Studio</title>
+  <meta name="description" content="Thoughtfully designed interiors where timeless materials, refined details, and everyday comfort come together beautifully." />
+
+  <!-- Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page">
+    <!-- ============ NAVBAR ============ -->
+    <header class="navbar" id="top">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#top" class="active">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+      </nav>
+
+      <a href="#top" class="logo" aria-label="Nestora home">Nestora</a>
+
+      <div class="nav-right">
+        <a href="#contact" class="btn btn-light">Contact Us</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="#top">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="btn btn-dark">Contact Us</a>
+      </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <main id="main">
+      <section class="hero">
+        <div class="hero-sketch" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="reveal">Crafting Atmospheres</span>
+            <span class="reveal">Shaping Experiences</span>
+          </h1>
+          <p class="hero-text reveal">
+            Thoughtfully designed interiors where timeless materials, refined details, and everyday comfort come together beautifully
+          </p>
+          <a href="#contact" class="btn btn-dark reveal">Start Your Project</a>
+        </div>
+
+        <div class="hero-gallery" aria-label="Featured interiors">
+          <figure class="card" style="--i:-2"><img src="assets/hero-1.jpg" alt="Warm wooden dining area with green shelving" /></figure>
+          <figure class="card" style="--i:-1"><img src="assets/hero-2.jpg" alt="Minimal study with desk and framed art" /></figure>
+          <figure class="card" style="--i:0"><img src="assets/hero-3.jpg" alt="Soft-lit bedroom with wood paneling" /></figure>
+          <figure class="card" style="--i:1"><img src="assets/hero-4.jpg" alt="Neutral living room with sculptural side table" /></figure>
+          <figure class="card" style="--i:2"><img src="assets/hero-5.jpg" alt="Arched bedroom with floor lamp" /></figure>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
