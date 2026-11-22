@@ -637,7 +637,9 @@
 .projects     { background: var(--cream); }
 .process      { background: var(--cream-2); }
 .testimonials { background: var(--cream); }
-.partners     { background: var(--cream-2); padding-top: clamp(64px, 8vw, 110px); }
+.partners     { background: var(--white); padding-top: clamp(64px, 8vw, 110px); }
+.partners .section-text { margin-top: 18px; }
+.partners .section-head { margin-bottom: 48px; }
 .blog         { background: var(--cream); }
 .faq          { background: var(--cream-2); }
 /* cards that sat on the darker cream now need to stand out on the light one */
