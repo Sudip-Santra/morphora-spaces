@@ -245,7 +245,7 @@
 /* =====================================================================
    FOOTER
    ===================================================================== */
-.footer { background: #1c1a17; color: #f6f1ea; padding-top: clamp(72px, 9vw, 120px); overflow: hidden; }
+.footer { background: #1c1a17; color: #f6f1ea; padding-top: clamp(36px, 3.5vw, 58px); overflow: hidden; }
 .footer .section-title { color: #f6f1ea; }
 .footer .section-title span + span { color: #b9b0a4; }
 
@@ -298,7 +298,8 @@
 .footer-wordmark {
   font-family: var(--display);
   font-weight: 600;
-  font-size: clamp(64px, 11.5vw, 200px);
+  font-size: clamp(40px, 9vw, 180px);
+  white-space: nowrap;
   line-height: 1;
   padding-bottom: .2em;
   letter-spacing: -0.05em;
@@ -725,3 +726,13 @@
   .testi-slide, .testi-slide.is-active { transition: none; transform: none; }
   .testi-dot.is-active::after { animation: none; transform: none; }
 }
+
+/* section head with a description + text link on the right (Blogs) */
+.section-head-aside { max-width: 440px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.section-head-aside p { color: var(--ink-soft); font-size: 16px; line-height: 1.6; }
+
+.footer-email { font-size: 17px; color: #b9b0a4; margin-top: -6px; transition: color .2s; }
+.footer-email:hover { color: #f6f1ea; }
+
+/* footer CTA: equal space above (footer top) and below (divider), right block vertically centred */
+.footer-cta { align-items: center; padding-bottom: clamp(36px, 3.5vw, 58px); }
