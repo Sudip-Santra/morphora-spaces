@@ -90,26 +90,37 @@ track.addEventListener('scroll', updateArrows, { passive: true });
 window.addEventListener('resize', updateArrows);
 updateArrows();
 
-// Drag-to-scroll with the mouse
+// Drag-to-scroll with the mouse (open hand = grab, closed hand while holding)
 let drag = null;
+let suppressClick = false;
 track.addEventListener('pointerdown', e => {
-  if (e.pointerType !== 'mouse') return;
+  if (e.pointerType !== 'mouse' || e.button !== 0) return;
   drag = { x: e.clientX, left: track.scrollLeft, moved: false };
+  track.classList.add('is-dragging');
   track.style.scrollSnapType = 'none';
   track.style.scrollBehavior = 'auto';
 });
 window.addEventListener('pointermove', e => {
   if (!drag) return;
   const dx = e.clientX - drag.x;
-  if (Math.abs(dx) > 4) drag.moved = true;
+  if (Math.abs(dx) > 5) drag.moved = true;
   track.scrollLeft = drag.left - dx;
 });
-window.addEventListener('pointerup', () => {
+function endDrag() {
   if (!drag) return;
+  suppressClick = drag.moved;          // a drag that moved must not count as a click
+  track.classList.remove('is-dragging');
   track.style.scrollSnapType = '';
   track.style.scrollBehavior = '';
   drag = null;
-});
+  setTimeout(() => { suppressClick = false; }, 0);
+}
+window.addEventListener('pointerup', endDrag);
+window.addEventListener('pointercancel', endDrag);
+// swallow the click that the browser fires right after releasing a drag
+track.addEventListener('click', e => {
+  if (suppressClick) { e.preventDefault(); e.stopPropagation(); suppressClick = false; }
+}, true);
 track.addEventListener('dragstart', e => e.preventDefault());
 
 // ---------- Gentle parallax on About images ----------

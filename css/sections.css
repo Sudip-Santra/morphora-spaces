@@ -154,10 +154,10 @@
 
 .project { flex: 0 0 clamp(240px, 21vw, 300px); scroll-snap-align: start; }
 .project--lg { flex-basis: clamp(300px, 30vw, 430px); }
-.project--low { margin-top: clamp(120px, 14vw, 200px); }
+.project--low { margin-top: clamp(80px, 8vw, 120px); }
 
-.project-img { overflow: hidden; aspect-ratio: 274 / 327; background: var(--cream); }
-.project--lg .project-img { aspect-ratio: 398 / 524; }
+.project-img { overflow: hidden; aspect-ratio: 274 / 330; background: var(--cream); }
+.project--lg .project-img { aspect-ratio: 430 / 470; }
 .project-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
 .project:hover .project-img img { transform: scale(1.05); }
 
@@ -448,7 +448,7 @@
 /* portfolio */
 .area { font-size: 15px; font-weight: 500; white-space: nowrap; }
 .project-meta h3 { font-size: 18px; }
-.project-partner { margin-top: 6px; font-size: 13.5px; color: var(--ink-soft); opacity: .85; }
+.project-partner { margin-top: 8px; font-size: 13.5px; color: var(--ink-soft); opacity: .85; }
 .project-img { display: block; }
 .projects-cta { margin-top: 56px; }
 
@@ -642,3 +642,34 @@
 .faq          { background: var(--cream-2); }
 /* cards that sat on the darker cream now need to stand out on the light one */
 .testimonials .quote-card:not(.quote-card--overlay) { background: var(--cream-2); }
+
+/* =====================================================================
+   ADVANTAGES — icon badges
+   ===================================================================== */
+.adv-badge {
+  position: relative;
+  width: 84px; height: 84px; margin: 0 auto 26px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(60,50,40,.2);
+  background: var(--cream);
+  transition: background-color .45s ease, border-color .45s ease, transform .45s cubic-bezier(.2,.7,.2,1);
+}
+.adv-badge::after {                       /* thin outer ring */
+  content: ""; position: absolute; inset: -7px; border-radius: 50%;
+  border: 1px dashed rgba(60,50,40,.18);
+  transition: transform 1.2s cubic-bezier(.2,.7,.2,1), border-color .45s;
+}
+.services-grid--5 .adv-icon {
+  width: 34px; height: 34px; margin: 0;
+  stroke: var(--ink); stroke-width: 1.25; fill: none;
+  transition: stroke .45s ease, transform .45s cubic-bezier(.2,.7,.2,1);
+}
+.services-grid--5 .service-card:hover .adv-badge { background: var(--ink); border-color: var(--ink); transform: translateY(-4px); }
+.services-grid--5 .service-card:hover .adv-badge::after { transform: rotate(90deg); border-color: rgba(60,50,40,.35); }
+.services-grid--5 .service-card:hover .adv-icon { stroke: var(--cream); transform: scale(1.06); }
+.services-grid--5 .service-card:hover 
+
+/* projects slider: grab hand, closed hand while dragging */
+.projects-track, .projects-track a { cursor: pointer; }
+.projects-track.is-dragging, .projects-track.is-dragging * { cursor: grabbing; user-select: none; }
