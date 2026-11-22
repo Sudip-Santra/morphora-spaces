@@ -295,8 +295,9 @@
 .footer-wordmark {
   font-family: var(--display);
   font-weight: 600;
-  font-size: clamp(80px, 15vw, 230px);
-  line-height: .78;
+  font-size: clamp(64px, 11.5vw, 200px);
+  line-height: 1;
+  padding-bottom: .2em;
   letter-spacing: -0.05em;
   color: #f6f1ea;
   user-select: none;
@@ -359,3 +360,4 @@
   .js .fade-up { opacity: 1; transform: none; transition: none; }
   .about-img { transform: none !important; }
 }
+
