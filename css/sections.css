@@ -736,3 +736,14 @@
 
 /* footer CTA: equal space above (footer top) and below (divider), right block vertically centred */
 .footer-cta { align-items: center; padding-bottom: clamp(36px, 3.5vw, 58px); }
+
+/* =====================================================================
+   STICKY NAVBAR
+   ===================================================================== */
+html { scroll-padding-top: 90px; }            /* in-page links land below the bar */
+.navbar.is-scrolled {
+  background: var(--cream);
+  border-bottom-color: rgba(60, 50, 40, .12);
+  padding-top: 12px; padding-bottom: 12px;
+}
+.navbar:has(.mobile-menu:not([hidden])) { background: var(--cream); border-bottom-color: rgba(60,50,40,.12); }

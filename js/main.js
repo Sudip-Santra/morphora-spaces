@@ -261,3 +261,9 @@ if (rotator) {
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { show(idx); start(); } });
   start();
 }
+
+// ---------- Sticky navbar: frosted background + border once the page scrolls ----------
+const navbar = document.querySelector('.navbar');
+const onNavScroll = () => navbar.classList.toggle('is-scrolled', window.scrollY > 12);
+window.addEventListener('scroll', onNavScroll, { passive: true });
+onNavScroll();
