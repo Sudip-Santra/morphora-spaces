@@ -267,3 +267,15 @@ const navbar = document.querySelector('.navbar');
 const onNavScroll = () => navbar.classList.toggle('is-scrolled', window.scrollY > 12);
 window.addEventListener('scroll', onNavScroll, { passive: true });
 onNavScroll();
+
+// ---------- "#top" links (logo, Home, Scroll to Top): the navbar is fixed, so scroll the window itself ----------
+document.querySelectorAll('a[href="#top"]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  setMenu(false);
+  window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  history.replaceState(null, '', location.pathname + location.search);
+}));
+
+// ---------- Footer year (always the current year) ----------
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();

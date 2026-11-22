@@ -1961,3 +1961,12 @@ html {
   width: 46px;
   height: 46px;
 }
+
+/* hero buttons: closer together; arrow inside a button */
+.hero .btn-row { gap: 12px; }
+.btn-icon { gap: 10px; }
+.btn-icon svg {
+  width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7;
+  stroke-linecap: round; stroke-linejoin: round; transition: transform .3s ease;
+}
+.btn-icon:hover svg { transform: translateX(4px); }
