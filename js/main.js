@@ -16,10 +16,10 @@ function setMenu(open) {
 toggle.addEventListener('click', () => setMenu(menu.hidden));
 menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-window.addEventListener('resize', () => { if (window.innerWidth > 900) setMenu(false); });
+window.addEventListener('resize', () => { if (window.innerWidth > 1320) setMenu(false); });
 
 // ---------- Active nav link follows scroll ----------
-const navLinks = [...document.querySelectorAll('.nav-links a')];
+const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
 const spyTargets = navLinks
   .map(a => document.querySelector(a.getAttribute('href')))
   .filter(Boolean);
@@ -131,20 +131,57 @@ if (!reduceMotion && parallaxEls.length) {
   runParallax();
 }
 
-// ---------- Newsletter ----------
-const form = document.querySelector('.newsletter');
-form.addEventListener('submit', e => {
-  e.preventDefault();
-  const input = form.querySelector('input');
-  const msg = form.querySelector('.newsletter-msg');
-  if (!input.checkValidity()) {
-    msg.textContent = 'Please enter a valid email address.';
-    input.focus();
-    return;
-  }
-  msg.textContent = 'Thanks — you’re on the list!';
-  form.reset();
-});
+// ---------- Partner logos marquee (duplicate once for a seamless loop) ----------
+const marqueeTrack = document.querySelector('.marquee-track');
+if (marqueeTrack && !reduceMotion) {
+  [...marqueeTrack.children].forEach(img => {
+    const clone = img.cloneNode(true);
+    clone.alt = '';
+    clone.setAttribute('aria-hidden', 'true');
+    marqueeTrack.appendChild(clone);
+  });
+}
+
+// ---------- Enquiry popup (Enquire Now / Consult Now / Talk to an expert) ----------
+const enquire = document.getElementById('enquire');
+if (enquire) {
+  document.querySelectorAll('[data-enquire]').forEach(btn => btn.addEventListener('click', e => {
+    e.preventDefault();
+    setMenu(false);
+    enquire.showModal();
+    enquire.querySelector('input').focus();
+  }));
+  enquire.querySelector('[data-close]').addEventListener('click', () => enquire.close());
+  enquire.addEventListener('click', e => {           // close when the click lands outside the box (on the backdrop)
+    const r = enquire.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) enquire.close();
+  });
+}
+
+// ---------- Callback form -> opens WhatsApp with the details filled in ----------
+const cbForm = document.querySelector('.callback-form');
+if (cbForm) {
+  cbForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const msg = cbForm.querySelector('.form-msg');
+    const fields = [...cbForm.querySelectorAll('input[required]')];
+    fields.forEach(f => f.classList.toggle('invalid', !f.checkValidity()));
+    const firstBad = fields.find(f => !f.checkValidity());
+    if (firstBad) {
+      msg.textContent = 'Please enter your name and a valid mobile number.';
+      firstBad.focus();
+      return;
+    }
+    const { name, company, mobile } = Object.fromEntries(new FormData(cbForm));
+    const text = `Hi Morphora Spaces, please call me back.\nName: ${name}` +
+      (company ? `\nCompany: ${company}` : '') + `\nMobile: ${mobile}`;
+    window.open(`https://wa.me/917719155155?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    msg.textContent = 'Thanks! WhatsApp has opened with your details. Just hit send.';
+    cbForm.reset();
+    setTimeout(() => enquire?.close(), 2500);
+  });
+  cbForm.addEventListener('input', e => e.target.classList.remove('invalid'));
+}
 
 // ---------- Footer year ----------
 document.getElementById('year').textContent = new Date().getFullYear();
