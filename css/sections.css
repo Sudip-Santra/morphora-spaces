@@ -2249,3 +2249,34 @@ html {
     transition: none;
   }
 }
+
+/* testimonial: keep the quote card over the photo on mobile too */
+@media (max-width: 560px) {
+  .testi-feature {
+    aspect-ratio: auto;
+    min-height: 520px;
+  }
+  .testi-feature > img {
+    position: absolute;
+    inset: 0;
+    aspect-ratio: auto;
+    height: 100%;
+  }
+  .quote-card--overlay {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 22px 18px 16px;
+  }
+  .quote-card--overlay blockquote {
+    font-size: 15.5px;
+    line-height: 1.55;
+  }
+  .testi-slide {
+    gap: 22px;
+  }
+  .testi-dots {
+    margin-top: 14px;
+  }
+}
