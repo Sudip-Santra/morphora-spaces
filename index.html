@@ -34,10 +34,10 @@
       <!-- ============ NAVBAR ============ -->
       <header class="navbar" id="top">
         <nav class="nav-links" aria-label="Primary">
+          <a href="#top" class="active">Home</a>
           <a href="#" data-demo>Design Gallery</a>
           <a href="#portfolio">Projects</a>
           <a href="#contact">Branches</a>
-          <a href="#blogs">Guides</a>
         </nav>
 
         <a href="#top" class="logo" aria-label="Kalacasa home"
@@ -46,17 +46,11 @@
 
         <div class="nav-right">
           <nav class="nav-links nav-links--right" aria-label="Secondary">
+            <a href="#blogs">Guides</a>
             <a href="#process">How it Works</a>
             <a href="#services">Services</a>
             <a href="#about">About Us</a>
           </nav>
-          <a href="#enquire" class="btn btn-light nav-call" data-enquire>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect width="18" height="18" x="3" y="4" rx="2" />
-              <path d="M16 2v4M8 2v4M3 10h18" />
-            </svg>
-            Book Free Consultation
-          </a>
           <button
             class="menu-toggle"
             aria-label="Open menu"
@@ -88,35 +82,39 @@
         </div>
 
         <nav class="drawer-links" aria-label="Mobile">
-          <a href="#" data-demo style="--i: 0"
+          <a href="#top" aria-current="page" style="--i: 0"
+            ><span>Home</span
+            ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
+          ></a>
+          <a href="#" data-demo style="--i: 1"
             ><span>Design Gallery</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
           ></a>
-          <a href="#portfolio" style="--i: 1"
+          <a href="#portfolio" style="--i: 2"
             ><span>Projects</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
           ></a>
-          <a href="#contact" style="--i: 2"
+          <a href="#contact" style="--i: 3"
             ><span>Branches</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
           ></a>
-          <a href="#blogs" style="--i: 3"
+          <a href="#blogs" style="--i: 4"
             ><span>Guides</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
           ></a>
-          <a href="#process" style="--i: 4"
+          <a href="#process" style="--i: 5"
             ><span>How it Works</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
           ></a>
-          <a href="#services" style="--i: 5"
+          <a href="#services" style="--i: 6"
             ><span>Services</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
           ></a>
-          <a href="#about" style="--i: 6"
+          <a href="#about" style="--i: 7"
             ><span>About Us</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
           ></a>
-          <a href="#contact" style="--i: 7"
+          <a href="#contact" style="--i: 8"
             ><span>Contact</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg
           ></a>
@@ -760,15 +758,31 @@
         <!-- ============ AWARDS ============ -->
         <section class="section awards" id="awards">
           <div class="container">
-            <div class="section-head section-head--center">
-              <p class="eyebrow fade-up">Awards</p>
+            <div class="awards-layout">
+            <div class="awards-intro">
+              <p class="eyebrow fade-up">Awards &amp; Achievements</p>
               <h2 class="section-title fade-up">
                 <span>Recognised for</span>
                 <span>Design Excellence</span>
               </h2>
+              <p class="awards-lead fade-up">
+                Our work and our team have been recognised by the industry,
+                from entrepreneurship awards to design and architecture
+                honours.
+              </p>
+              <ul class="achievements fade-up" aria-label="Other achievements">
+                <li>IIA Achievers Award</li>
+                <li>Constro Achievements Award</li>
+                <li>ASEA Best Thesis Award</li>
+                <li>Jury Award, Architectural Magazine</li>
+                <li>Art Director Certification, FTII Pune</li>
+                <li>Product Design Achievement</li>
+              </ul>
             </div>
             <div class="awards-grid">
               <article class="award fade-up">
+                <span class="award-year">2024</span>
+                <span class="award-badge" aria-hidden="true">
                 <svg class="award-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
                   <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
@@ -777,17 +791,22 @@
                   <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
                   <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
                 </svg>
+                </span>
                 <h3>Pioneering Entrepreneurship Excellence</h3>
                 <p>Innovative Business Entrepreneurship Award</p>
               </article>
               <article class="award fade-up">
+                <span class="award-year">2026</span>
+                <span class="award-badge" aria-hidden="true">
                 <svg class="award-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
                   <circle cx="12" cy="8" r="6" />
                 </svg>
-                <h3>Leading Integrated Interior Design Solutions Provider 2026</h3>
+                </span>
+                <h3>Leading Integrated Interior Design Solutions Provider</h3>
                 <p>Maharashtra Excellence Award &amp; Conclave 2026</p>
               </article>
+            </div>
             </div>
           </div>
         </section>

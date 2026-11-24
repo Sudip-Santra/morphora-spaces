@@ -2014,7 +2014,6 @@ html {
   .about-img--4 {
     width: calc((100% - 2 * var(--side) - 12px) / 2);
     margin: 0 6px;
-    border-radius: 4px;
     vertical-align: top;
   }
   .about-content {
@@ -2343,7 +2342,6 @@ html {
   margin: 0 auto;
   aspect-ratio: 20 / 9;
   overflow: hidden;
-  border-radius: 6px;
   background: var(--cream-2);
   user-select: none;
   touch-action: pan-y;
@@ -2578,5 +2576,149 @@ html {
 @media (min-width: 1101px) {
   .footer-cols--site {
     grid-template-columns: 1.35fr 0.8fr 0.9fr 1.35fr 1.1fr;
+  }
+}
+
+/* =====================================================================
+   AWARDS (v2): darker cream band, intro + achievements left, cards right
+   ===================================================================== */
+.awards {
+  background: var(--cream-2);
+}
+.awards-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: clamp(40px, 6vw, 96px);
+  align-items: center;
+}
+.awards-lead {
+  margin-top: 20px;
+  max-width: 440px;
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.achievements {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+.achievements li {
+  padding: 9px 16px;
+  border: 1px solid rgba(60, 50, 40, 0.2);
+  border-radius: var(--radius-pill);
+  background: var(--cream);
+  font-size: 13.5px;
+  color: var(--ink);
+}
+.awards .awards-grid {
+  max-width: none;
+  margin: 0;
+}
+.awards .award {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--cream);
+  border-color: rgba(60, 50, 40, 0.16);
+  padding: clamp(28px, 3vw, 40px);
+}
+.awards .award:hover {
+  background: var(--white);
+}
+.award-year {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.award-badge {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(60, 50, 40, 0.2);
+  background: var(--cream-2);
+  transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+.award-badge::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+  border-radius: 50%;
+  border: 1px dashed rgba(60, 50, 40, 0.2);
+}
+.award-badge .award-icon {
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  transition: stroke 0.4s ease;
+}
+.award:hover .award-badge {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.award:hover .award-badge .award-icon {
+  stroke: var(--white);
+}
+.awards .award h3 {
+  font-size: clamp(19px, 1.6vw, 22px);
+  margin-bottom: 12px;
+}
+.awards .award p {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(60, 50, 40, 0.14);
+}
+
+@media (max-width: 1024px) {
+  .awards-layout {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .awards .awards-grid {
+    grid-template-columns: 1fr;
+  }
+  .achievements {
+    margin-top: 24px;
+    gap: 8px;
+  }
+  .achievements li {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
+
+/* guides on mobile: horizontal swipe row, like the projects track */
+@media (max-width: 560px) {
+  .blog-grid--3 {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin: 0 calc(-1 * var(--side));
+    padding: 0 var(--side) 4px;
+    scroll-padding: 0 var(--side);
+    overscroll-behavior-x: contain;
+  }
+  .blog-grid--3::-webkit-scrollbar {
+    display: none;
+  }
+  .blog-grid--3 .post {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
   }
 }

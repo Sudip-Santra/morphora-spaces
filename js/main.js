@@ -31,17 +31,27 @@ matchMedia('(min-width: 1321px)').addEventListener('change', e => e.matches && s
 // ---------- Active nav link follows scroll ----------
 const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]:not([href="#"])')];
 const spyTargets = navLinks
+  .filter(a => a.getAttribute('href') !== '#top')       // "#top" is the navbar itself
   .map(a => document.querySelector(a.getAttribute('href')))
   .filter(Boolean);
+const setActive = id => navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
 
 const spy = new IntersectionObserver(entries => {
   entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    const id = '#' + entry.target.id;
-    navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+    if (entry.isIntersecting) setActive('#' + entry.target.id);
   });
 }, { rootMargin: '-45% 0px -50% 0px' });
 spyTargets.forEach(t => spy.observe(t));
+
+// "Home" is active while the hero is on screen
+const heroEl = document.querySelector('.hero');
+if (heroEl) {
+  const onHomeCheck = () => {
+    if (window.scrollY < heroEl.offsetHeight - window.innerHeight / 2) setActive('#top');
+  };
+  window.addEventListener('scroll', onHomeCheck, { passive: true });
+  onHomeCheck();
+}
 
 // ---------- Scroll reveal (staggered within each group) ----------
 const revealEls = document.querySelectorAll('.fade-up');
