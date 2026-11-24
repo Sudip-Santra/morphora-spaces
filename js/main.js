@@ -4,19 +4,29 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
 document.querySelectorAll('.hero .reveal').forEach((el, i) => el.style.setProperty('--d', i));
 window.addEventListener('load', () => document.body.classList.add('is-loaded'));
 
-// ---------- Mobile menu ----------
+// ---------- Mobile drawer (slides in from the right) ----------
 const toggle = document.querySelector('.menu-toggle');
-const menu = document.getElementById('mobile-menu');
+const drawer = document.getElementById('mobile-menu');
+const rootEl = document.documentElement;
+const isMenuOpen = () => rootEl.classList.contains('menu-open');
 
 function setMenu(open) {
+  rootEl.classList.toggle('menu-open', open);
   toggle.setAttribute('aria-expanded', String(open));
-  toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  menu.hidden = !open;
+  drawer.inert = !open;
+  if (open) setTimeout(() => drawer.querySelector('.drawer-close').focus({ preventScroll: true }), 60);
 }
-toggle.addEventListener('click', () => setMenu(menu.hidden));
-menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-window.addEventListener('resize', () => { if (window.innerWidth > 1320) setMenu(false); });
+toggle.addEventListener('click', () => setMenu(true));
+document.querySelectorAll('[data-drawer-close], .drawer a').forEach(el => el.addEventListener('click', () => {
+  const wasOpen = isMenuOpen();
+  setMenu(false);
+  if (wasOpen && el.matches('[data-drawer-close]')) toggle.focus({ preventScroll: true });
+}));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && isMenuOpen()) { setMenu(false); toggle.focus(); }
+});
+// close if the screen grows past the drawer breakpoint
+matchMedia('(min-width: 1321px)').addEventListener('change', e => e.matches && setMenu(false));
 
 // ---------- Active nav link follows scroll ----------
 const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
