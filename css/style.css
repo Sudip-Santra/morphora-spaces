@@ -614,7 +614,6 @@ summary {
   .card {
     transform: none !important;
     scroll-snap-align: center;
-    border-radius: 4px;
   }
   .hero-gallery {
     margin-bottom: 40px;

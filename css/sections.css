@@ -2014,7 +2014,6 @@ html {
   .about-img--4 {
     width: calc((100% - 2 * var(--side) - 12px) / 2);
     margin: 0 6px;
-    border-radius: 4px;
     vertical-align: top;
   }
   .about-content {
@@ -2278,5 +2277,27 @@ html {
   }
   .testi-dots {
     margin-top: 14px;
+  }
+}
+
+/* blogs on mobile: horizontal swipe row, like the projects track */
+@media (max-width: 560px) {
+  .blog-grid--3 {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin: 0 calc(-1 * var(--side));
+    padding: 0 var(--side) 4px;
+    scroll-padding: 0 var(--side);
+    overscroll-behavior-x: contain;
+  }
+  .blog-grid--3::-webkit-scrollbar {
+    display: none;
+  }
+  .blog-grid--3 .post {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
   }
 }
