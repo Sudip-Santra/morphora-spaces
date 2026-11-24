@@ -328,3 +328,11 @@ document.querySelectorAll('a[href="#top"]').forEach(a => a.addEventListener('cli
 // ---------- Footer year (always the current year) ----------
 const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// ---------- 3D design vs actual site slider ----------
+document.querySelectorAll('.ba-slider').forEach(slider => {
+  const range = slider.querySelector('.ba-range');
+  const set = () => slider.style.setProperty('--pos', `${range.value}%`);
+  range.addEventListener('input', set);
+  set();
+});
