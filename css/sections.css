@@ -2196,3 +2196,56 @@ html {
     font-size: 13.5px;
   }
 }
+
+/* =====================================================================
+   DEMO TOOLTIP (outside links show this instead of navigating)
+   ===================================================================== */
+.demo-tip {
+  position: fixed;
+  z-index: 200;
+  max-width: min(280px, calc(100vw - 24px));
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 13.5px;
+  line-height: 1.45;
+  text-align: center;
+  box-shadow: 0 12px 30px -10px rgba(28, 26, 23, 0.45);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+.demo-tip::after {
+  content: "";
+  position: absolute;
+  left: var(--arrow-x, 50%);
+  top: 100%;
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.demo-tip.is-below::after {
+  top: 0;
+}
+.demo-tip.is-below {
+  transform: translateY(-4px);
+}
+.demo-tip.is-visible {
+  opacity: 1;
+  transform: none;
+}
+/* on the dark footer, flip to a light bubble */
+.demo-tip.on-dark {
+  background: var(--cream);
+  color: var(--ink);
+}
+@media (prefers-reduced-motion: reduce) {
+  .demo-tip {
+    transition: none;
+  }
+}

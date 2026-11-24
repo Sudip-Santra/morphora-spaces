@@ -29,7 +29,7 @@ document.addEventListener('keydown', e => {
 matchMedia('(min-width: 1321px)').addEventListener('change', e => e.matches && setMenu(false));
 
 // ---------- Active nav link follows scroll ----------
-const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]:not([href="#"])')];
 const spyTargets = navLinks
   .map(a => document.querySelector(a.getAttribute('href')))
   .filter(Boolean);
@@ -179,7 +179,49 @@ if (enquire) {
   });
 }
 
-// ---------- Callback form -> opens WhatsApp with the details filled in ----------
+// ---------- Demo site: outside links don't navigate, they show a tooltip instead ----------
+const demoTip = document.createElement('div');
+demoTip.className = 'demo-tip';
+demoTip.setAttribute('role', 'status');
+demoTip.setAttribute('aria-live', 'polite');
+demoTip.textContent = 'This is a demo site. This link goes live once the website is yours.';
+document.body.appendChild(demoTip);
+let demoTimer = null;
+let demoTipY = 0;
+
+function showDemoTip(link) {
+  const r = link.getBoundingClientRect();
+  demoTip.classList.remove('is-visible', 'is-below');
+  demoTip.classList.toggle('on-dark', !!link.closest('.footer'));
+  // measure, then place centred above the link (or below if there's no room)
+  const tw = demoTip.offsetWidth, th = demoTip.offsetHeight, pad = 12;
+  const vw = document.documentElement.clientWidth;
+  const left = Math.min(Math.max(r.left + r.width / 2 - tw / 2, pad), vw - tw - pad);
+  const below = r.top - th - 12 < pad;
+  demoTipY = window.scrollY;
+  demoTip.style.left = `${left}px`;
+  demoTip.style.top = `${below ? r.bottom + 12 : r.top - th - 12}px`;
+  demoTip.style.setProperty('--arrow-x', `${Math.min(Math.max(r.left + r.width / 2 - left, 16), tw - 16)}px`);
+  demoTip.classList.toggle('is-below', below);
+  void demoTip.offsetWidth;
+  demoTip.classList.add('is-visible');
+  clearTimeout(demoTimer);
+  demoTimer = setTimeout(() => demoTip.classList.remove('is-visible'), 2600);
+}
+// capture phase, so the drawer stays open and no other click handler runs
+['click', 'auxclick'].forEach(type => document.addEventListener(type, e => {
+  const link = e.target.closest('a[data-demo]');
+  if (!link) return;
+  e.preventDefault();
+  e.stopPropagation();
+  showDemoTip(link);
+}, true));
+// hide once the page has really scrolled away (ignore tiny/settling scrolls)
+window.addEventListener('scroll', () => {
+  if (Math.abs(window.scrollY - demoTipY) > 60) demoTip.classList.remove('is-visible');
+}, { passive: true });
+
+// ---------- Callback form (demo: nothing is sent) ----------
 const cbForm = document.querySelector('.callback-form');
 if (cbForm) {
   cbForm.addEventListener('submit', e => {
@@ -193,11 +235,8 @@ if (cbForm) {
       firstBad.focus();
       return;
     }
-    const { name, company, mobile } = Object.fromEntries(new FormData(cbForm));
-    const text = `Hi Morphora Spaces, please call me back.\nName: ${name}` +
-      (company ? `\nCompany: ${company}` : '') + `\nMobile: ${mobile}`;
-    window.open(`https://wa.me/917719155155?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-    msg.textContent = 'Thanks! WhatsApp has opened with your details. Just hit send.';
+    // demo site: nothing is sent anywhere
+    msg.textContent = 'Thanks! This is a demo site, so the form goes live once the website is yours.';
     cbForm.reset();
     setTimeout(() => enquire?.close(), 2500);
   });
